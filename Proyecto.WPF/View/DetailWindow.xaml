@@ -1,0 +1,165 @@
+﻿<Window x:Class="Proyecto.WPF.View.DetailWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Nueva canción"
+        Height="750"
+        Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#121212">
+
+    <Window.Resources>
+        <Style x:Key="CampoTexto" TargetType="TextBox">
+            <Setter Property="Background" Value="#242424"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="#444444"/>
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,12"/>
+        </Style>
+
+        <Style x:Key="Etiqueta" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#B3B3B3"/>
+            <Setter Property="FontSize" Value="13"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,20">
+            <TextBlock Text="Nueva canción"
+                       Foreground="White"
+                       FontSize="30"
+                       FontWeight="Bold"/>
+
+            <TextBlock Text="Introduce la información de la canción"
+                       Foreground="#B3B3B3"
+                       FontSize="14"
+                       Margin="0,5,0,0"/>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1"
+                      VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+
+                <TextBlock Text="INFORMACIÓN GENERAL"
+                           Foreground="#1DB954"
+                           FontSize="16"
+                           FontWeight="Bold"
+                           Margin="0,0,0,15"/>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Column="0" Margin="0,0,15,0">
+                        <TextBlock Text="Título" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtTitulo" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Artista" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtArtista" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Género" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtGenero" Style="{StaticResource CampoTexto}"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="Duración (milisegundos)" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtDuracionMs" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Año" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtAnio" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Popularidad (0-100)" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtPopularidad" Style="{StaticResource CampoTexto}"/>
+                    </StackPanel>
+                </Grid>
+
+                <CheckBox x:Name="chkExplicita"
+                          Content="Contenido explícito"
+                          Foreground="White"
+                          Margin="0,0,0,25"/>
+
+                <TextBlock Text="CARACTERÍSTICAS MUSICALES"
+                           Foreground="#1DB954"
+                           FontSize="16"
+                           FontWeight="Bold"
+                           Margin="0,0,0,15"/>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Column="0" Margin="0,0,15,0">
+                        <TextBlock Text="Bailabilidad" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtBailabilidad" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Energía" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtEnergia" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Tonalidad" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtTonalidad" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Volumen (dB)" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtVolumenDb" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Modo" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtModo" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Habla" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtHabla" Style="{StaticResource CampoTexto}"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="Acústica" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtAcustica" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Instrumentalidad" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtInstrumentalidad" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Directo" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtDirecto" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Valencia" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtValencia" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Tempo" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtTempo" Style="{StaticResource CampoTexto}"/>
+                    </StackPanel>
+                </Grid>
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,20,0,0">
+
+            <Button Content="Cancelar"
+                    Width="110"
+                    Height="40"
+                    Margin="0,0,10,0"
+                    Background="#333333"
+                    Foreground="White"
+                    BorderThickness="0"
+                    Click="Cancelar_Click"/>
+
+            <Button Content="Guardar canción"
+                    Width="160"
+                    Height="40"
+                    Background="#1DB954"
+                    Foreground="Black"
+                    FontWeight="Bold"
+                    BorderThickness="0"
+                    Click="Guardar_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

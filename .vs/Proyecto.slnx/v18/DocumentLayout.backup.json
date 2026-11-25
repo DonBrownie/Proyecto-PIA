@@ -1,0 +1,705 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\proyecto.wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\proyecto.wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\services\\authapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\services\\authapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\controllers\\cancionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\controllers\\cancionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\dtos\\registrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\dtos\\registrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\detailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\detailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\principalwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\principalwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\principalwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\principalwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\masterwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\masterwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\services\\cancionapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\services\\cancionapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\services\\authsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\services\\authsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\proyecto.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\proyecto.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\viewmodel\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\model\\loginresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\model\\loginresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\model\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\model\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\viewmodel\\masterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\masterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\detailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\detailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.datos\\models\\cancion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\models\\cancion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\masterwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\masterwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\viewmodel\\principalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\principalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\viewmodel\\detailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\detailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\viewmodel\\registroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\registroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\services\\cancionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\services\\cancionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.datos\\repositories\\mysqlcancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\repositories\\mysqlcancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\dtos\\canciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\dtos\\canciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\model\\registroresponemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\model\\registroresponemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\registrowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\registrowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\view\\registrowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\registrowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.datos\\repositories\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\repositories\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.wpf\\model\\registromodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\model\\registromodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.api\\mapper\\cancionmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\mapper\\cancionmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.datos\\proyecto.datos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\proyecto.datos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\downloads\\proyecto_spotify_organizado\\proyecto_spotify_organizado\\proyecto.datos\\repositories\\interfaces\\icancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\repositories\\interfaces\\icancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Proyecto.WPF",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Proyecto.WPF.csproj",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Proyecto.WPF.csproj",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Proyecto.WPF.csproj",
+              "RelativeToolTip": "Proyecto.WPF\\Proyecto.WPF.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T16:49:50.538Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Proyecto.WPF"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DetailWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\DetailWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\DetailWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\DetailWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\DetailWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:07:03.189Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Cancion.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Models\\Cancion.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Models\\Cancion.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Models\\Cancion.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Models\\Cancion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:06:19.664Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthSession.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Services\\AuthSession.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Services\\AuthSession.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Services\\AuthSession.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Services\\AuthSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:10:39.158Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CancionApiService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Services\\CancionApiService.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Services\\CancionApiService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Services\\CancionApiService.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Services\\CancionApiService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:11:54.152Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Proyecto.API",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Proyecto.API.csproj",
+              "RelativeDocumentMoniker": "Proyecto.API\\Proyecto.API.csproj",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Proyecto.API.csproj",
+              "RelativeToolTip": "Proyecto.API\\Proyecto.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T15:12:18.158Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Proyecto.API"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegistroDto.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\DTOs\\RegistroDto.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\DTOs\\RegistroDto.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\DTOs\\RegistroDto.cs",
+              "RelativeToolTip": "Proyecto.API\\DTOs\\RegistroDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:55:15.417Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:21:32.575Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "Proyecto.API\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:51:56.438Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Program.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Program.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Program.cs",
+              "RelativeToolTip": "Proyecto.API\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAFkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T08:19:56.763Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Proyecto.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:52:00.968Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CancionesController.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Controllers\\CancionesController.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Controllers\\CancionesController.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Controllers\\CancionesController.cs",
+              "RelativeToolTip": "Proyecto.API\\Controllers\\CancionesController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:52:01.504Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwDIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:20:10.405Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthApiService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Services\\AuthApiService.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Services\\AuthApiService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Services\\AuthApiService.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Services\\AuthApiService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:05:57.187Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MasterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\MasterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\MasterWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\MasterWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\MasterWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA9wDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:57:20.693Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PrincipalWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\PrincipalWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\PrincipalWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\PrincipalWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\PrincipalWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T14:36:26.706Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PrincipalWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\PrincipalWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\PrincipalWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\PrincipalWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\PrincipalWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowDAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:39:56.216Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFcVAAAAAAAAAAAgwGMVAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-11-25T14:40:31.721Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MasterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\MasterViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\MasterViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\MasterViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\MasterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:37:15.65Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Model\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Model\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Model\\LoginModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Model\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:04:21.581Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MasterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\MasterWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\MasterWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\MasterWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\MasterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T14:36:36.873Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\RelayCommand.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\RelayCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:23:02.195Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Model\\LoginResponseModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Model\\LoginResponseModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Model\\LoginResponseModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Model\\LoginResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:05:26.887Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PrincipalViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\PrincipalViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\PrincipalViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\PrincipalViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\PrincipalViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:37:06.626Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\LoginWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T14:21:55.427Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DetailWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\DetailWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\DetailWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\DetailWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\DetailWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T14:36:47.122Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RegistroViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\RegistroViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\RegistroViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\RegistroViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\RegistroViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:29:17.288Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\DetailViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\DetailViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\ViewModel\\DetailViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\DetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:37:24.692Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CancionService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Services\\CancionService.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Services\\CancionService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Services\\CancionService.cs",
+              "RelativeToolTip": "Proyecto.API\\Services\\CancionService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA4wDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:51:49.103Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Proyecto.API\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:55:21.032Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MySqlCancionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Repositories\\MySqlCancionRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Repositories\\MySqlCancionRepository.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Repositories\\MySqlCancionRepository.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Repositories\\MySqlCancionRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:58:41.699Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CancionDto.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\DTOs\\CancionDto.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\DTOs\\CancionDto.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\DTOs\\CancionDto.cs",
+              "RelativeToolTip": "Proyecto.API\\DTOs\\CancionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T08:27:41.23Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RegistroResponeModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Model\\RegistroResponeModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Model\\RegistroResponeModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Model\\RegistroResponeModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Model\\RegistroResponeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T13:33:10.874Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RegistroWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\RegistroWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\RegistroWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\RegistroWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\RegistroWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:15:40.265Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegistroModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Model\\RegistroModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Model\\RegistroModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\Model\\RegistroModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Model\\RegistroModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:03:43.131Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RegistroWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\RegistroWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\RegistroWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.WPF\\View\\RegistroWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\RegistroWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T13:13:18.522Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Repositories\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Repositories\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Repositories\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Repositories\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:01:21.49Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Proyecto.Datos",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Proyecto.Datos.csproj",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Proyecto.Datos.csproj",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Proyecto.Datos.csproj",
+              "RelativeToolTip": "Proyecto.Datos\\Proyecto.Datos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-24T09:58:53.643Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Proyecto.Datos"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CancionMapper.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Mapper\\CancionMapper.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Mapper\\CancionMapper.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.API\\Mapper\\CancionMapper.cs",
+              "RelativeToolTip": "Proyecto.API\\Mapper\\CancionMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T09:27:55.168Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ICancionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Repositories\\Interfaces\\ICancionRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Repositories\\Interfaces\\ICancionRepository.cs",
+              "ToolTip": "C:\\Users\\rodri\\Downloads\\Proyecto_Spotify_Organizado\\Proyecto_Spotify_Organizado\\Proyecto.Datos\\Repositories\\Interfaces\\ICancionRepository.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Repositories\\Interfaces\\ICancionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:57:07.339Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
