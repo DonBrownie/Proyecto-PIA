@@ -1,5 +1,7 @@
 <Solution>
   <Project Path="Proyecto.API/Proyecto.API.csproj" Id="29cba436-ec86-4c2c-ad94-cbb7876a8a0c" />
+  <Project Path="Proyecto.Consola/Proyecto.Consola.csproj" />
   <Project Path="Proyecto.Datos/Proyecto.Datos.csproj" Id="07341891-004a-4a4c-af4d-074a62520d83" />
+  <Project Path="Proyecto.MAUI/Proyecto.MAUI.csproj" />
   <Project Path="Proyecto.WPF/Proyecto.WPF.csproj" Id="34c256bc-30a5-4d5c-9ed3-8750dc929051" />
 </Solution>

@@ -2,6 +2,8 @@
 using Proyecto.WPF.Model;
 using Proyecto.WPF.Services;
 using System.ComponentModel;
+using System.Net.Http;
+using System.Text.Json;
 using System.Windows.Input;
 
 namespace Proyecto.WPF.ViewModel
@@ -54,9 +56,17 @@ namespace Proyecto.WPF.ViewModel
                     LoginCorrecto?.Invoke();
                 }
             }
-            catch (Exception)
+            catch (HttpRequestException ex)
             {
-                Mensaje = "Usuario o contraseña incorrectos.";
+                Mensaje = ex.Message;
+            }
+            catch (TaskCanceledException)
+            {
+                Mensaje = "La API no responde. Comprueba que esté iniciada.";
+            }
+            catch (JsonException ex)
+            {
+                Mensaje = ex.Message;
             }
         }
 

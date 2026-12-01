@@ -7,7 +7,11 @@ public class CancionDto
 {
     [Required]
     public string Artista { get; set; } = "";
+    [Required]
     public string Titulo { get; set; } = "";
+    public string SpotifyId { get; set; } = "";
+    public string AlbumName { get; set; } = "";
+    public int TimeSignature { get; set; }
     public int DuracionMs { get; set; }
     public bool Explicita { get; set; }
     public int Anio { get; set; }

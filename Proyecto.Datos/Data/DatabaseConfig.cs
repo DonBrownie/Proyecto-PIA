@@ -15,12 +15,14 @@ public static class DatabaseConfig
             .GetConnectionString("MySql")
             ?? throw new InvalidOperationException(
                 "No se encontró la conexión MySql.");
+        string versionText = configuration[$"{PersistenceOptions.SectionName}:MySqlServerVersion"] ?? "8.0.36";
+        if (!Version.TryParse(versionText, out Version? version))
+        {
+            throw new InvalidOperationException("La versión configurada de MySQL no es válida.");
+        }
 
         services.AddDbContext<AppDbContext>(options =>
-            options.UseMySql(
-                connectionString,
-                ServerVersion.AutoDetect(connectionString)
-            )
+            options.UseMySql(connectionString, new MySqlServerVersion(version))
         );
 
         return services;

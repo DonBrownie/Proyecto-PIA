@@ -30,6 +30,66 @@ public class MySqlCancionRepository : ICancionRepository
         await _context.SaveChangesAsync();
     }
 
+    public async Task ImportarAsync(IReadOnlyCollection<Cancion> canciones)
+    {
+        List<string> ids = canciones
+            .Select(c => c.DatasetId)
+            .Where(id => !string.IsNullOrWhiteSpace(id))
+            .Select(id => id!)
+            .Distinct(StringComparer.Ordinal)
+            .ToList();
+        var existentes = new Dictionary<string, Cancion>(StringComparer.Ordinal);
+        foreach (string[] lote in ids.Chunk(1000))
+        {
+            List<Cancion> encontrados = await _context.Canciones
+                .Where(c => c.DatasetId != null && lote.Contains(c.DatasetId))
+                .ToListAsync();
+            foreach (Cancion existente in encontrados)
+            {
+                existentes[existente.DatasetId!] = existente;
+            }
+        }
+
+        foreach (Cancion cancion in canciones)
+        {
+            if (!string.IsNullOrWhiteSpace(cancion.DatasetId) && existentes.TryGetValue(cancion.DatasetId, out Cancion? existente))
+            {
+                Copiar(cancion, existente);
+                continue;
+            }
+
+            _context.Canciones.Add(cancion);
+        }
+
+        await _context.SaveChangesAsync();
+    }
+
+    private static void Copiar(Cancion origen, Cancion destino)
+    {
+        destino.DatasetId = origen.DatasetId;
+        destino.SpotifyId = origen.SpotifyId;
+        destino.Artista = origen.Artista;
+        destino.Titulo = origen.Titulo;
+        destino.AlbumName = origen.AlbumName;
+        destino.TimeSignature = origen.TimeSignature;
+        destino.DuracionMs = origen.DuracionMs;
+        destino.Explicita = origen.Explicita;
+        destino.Anio = origen.Anio;
+        destino.Popularidad = origen.Popularidad;
+        destino.Bailabilidad = origen.Bailabilidad;
+        destino.Energia = origen.Energia;
+        destino.Tonalidad = origen.Tonalidad;
+        destino.VolumenDb = origen.VolumenDb;
+        destino.Modo = origen.Modo;
+        destino.Habla = origen.Habla;
+        destino.Acustica = origen.Acustica;
+        destino.Instrumentalidad = origen.Instrumentalidad;
+        destino.Directo = origen.Directo;
+        destino.Valencia = origen.Valencia;
+        destino.Tempo = origen.Tempo;
+        destino.Genero = origen.Genero;
+    }
+
     public async Task ActualizarAsync(Cancion cancion)
     {
         /// Si usamos una misma entidad para buscar y actualizar no es necesario el .update ya que .net ya hace el seguimiento y sabe cual se a actualizado

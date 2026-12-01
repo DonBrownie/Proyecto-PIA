@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Proyecto.API\Proyecto.API.csproj" />
     <ProjectReference Include="..\Proyecto.Datos\Proyecto.Datos.csproj" />
   </ItemGroup>

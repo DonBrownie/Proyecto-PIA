@@ -32,6 +32,10 @@ namespace Proyecto.Datos.Migrations
                     b.Property<double>("Acustica")
                         .HasColumnType("double");
 
+                    b.Property<string>("AlbumName")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
                     b.Property<int>("Anio")
                         .HasColumnType("int");
 
@@ -48,6 +52,10 @@ namespace Proyecto.Datos.Migrations
                     b.Property<int>("DuracionMs")
                         .HasColumnType("int");
 
+                    b.Property<string>("DatasetId")
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
+
                     b.Property<double>("Energia")
                         .HasColumnType("double");
 
@@ -58,11 +66,18 @@ namespace Proyecto.Datos.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
+                    b.Property<string>("SpotifyId")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
                     b.Property<double>("Habla")
                         .HasColumnType("double");
 
                     b.Property<double>("Instrumentalidad")
                         .HasColumnType("double");
+
+                    b.Property<int?>("MySqlId")
+                        .HasColumnType("int");
 
                     b.Property<int>("Modo")
                         .HasColumnType("int");
@@ -77,6 +92,9 @@ namespace Proyecto.Datos.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
+                    b.Property<int>("TimeSignature")
+                        .HasColumnType("int");
+
                     b.Property<int>("Tonalidad")
                         .HasColumnType("int");
 
@@ -87,6 +105,12 @@ namespace Proyecto.Datos.Migrations
                         .HasColumnType("double");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("DatasetId")
+                        .IsUnique();
+
+                    b.HasIndex("MySqlId")
+                        .IsUnique();
 
                     b.ToTable("Canciones");
                 });

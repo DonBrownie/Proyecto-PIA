@@ -1,6 +1,7 @@
 ﻿
 using System;
 using System.ComponentModel;
+using System.Net.Http;
 using System.Threading.Tasks;
 using System.Windows;
 using Proyecto.WPF.Model;
@@ -89,23 +90,21 @@ namespace Proyecto.WPF.ViewModel
                 Contrasena = Contrasena
             };
 
-                RegistroResponeModel resultado = await _authService.RegistrarAsync(registro);
-
-                if (resultado != null)
+                try
                 {
-                    Mensaje =  resultado.Mensaje;
+                    RegistroResponeModel? resultado = await _authService.RegistrarAsync(registro);
+                    Mensaje = resultado?.Mensaje ?? "La API no devolvió el resultado del registro.";
 
-                if (!string.IsNullOrWhiteSpace(Mensaje))
-                {
-                    Usuario = "";
-                    Email = "";
-                    Contrasena = "";
+                    if (resultado?.Id is not null)
+                    {
+                        Usuario = "";
+                        Email = "";
+                        Contrasena = "";
+                    }
                 }
-
-                }
-                else
+                catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or System.Text.Json.JsonException)
                 {
-                    Mensaje = "No se recibio una respuesta de la api";
+                    Mensaje = $"No se pudo completar el registro: {ex.Message}";
                 }
         }
         

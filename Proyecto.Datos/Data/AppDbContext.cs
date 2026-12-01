@@ -18,6 +18,13 @@ public class AppDbContext : DbContext
     {
         base.OnModelCreating(modelBuilder);
 
+        modelBuilder.Entity<Cancion>(entity =>
+        {
+            entity.HasIndex(c => c.DatasetId).IsUnique();
+            entity.HasIndex(c => c.MySqlId).IsUnique();
+            entity.Property(c => c.DatasetId).HasMaxLength(64);
+        });
+
         modelBuilder.Entity<Usuario>(entity =>
         {
             entity.HasKey(u => u.Id);

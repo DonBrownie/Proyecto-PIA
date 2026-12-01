@@ -4,8 +4,13 @@ public class Cancion
 {
     public int Id { get; set; }
 
+    public string? DatasetId { get; set; }
+    public int? MySqlId { get; set; }
+    public string SpotifyId { get; set; } = "";
     public string Artista { get; set; } = "";
     public string Titulo { get; set; } = "";
+    public string AlbumName { get; set; } = "";
+    public int TimeSignature { get; set; }
     public int DuracionMs { get; set; }
     public bool Explicita { get; set; }
     public int Anio { get; set; }

@@ -35,20 +35,45 @@ builder.Services.AddSwaggerGen(options =>
         });
 });
 
-// Base de datos MySQL
+// Configuración y repositorios de canciones
+builder.Services.Configure<PersistenceOptions>(
+    builder.Configuration.GetSection(PersistenceOptions.SectionName));
 builder.Services.AddDatabase(builder.Configuration);
-
-// Repositorio de canciones
-builder.Services.AddScoped<ICancionRepository, MySqlCancionRepository>();
-builder.Services.AddScoped<IUsuarioRepository, UsuarioRepository>();
+builder.Services.AddSingleton<DataSetCancionRepository>();
+builder.Services.AddSingleton<DataSetUsuarioRepository>();
+builder.Services.AddSingleton(serviceProvider => new PersistenceState(
+    serviceProvider.GetRequiredService<Microsoft.Extensions.Options.IOptions<PersistenceOptions>>().Value.InitialMode));
+builder.Services.AddScoped<MySqlCancionRepository>();
+builder.Services.AddScoped<UsuarioRepository>();
+builder.Services.AddScoped<ICancionRepository>(serviceProvider =>
+    serviceProvider.GetRequiredService<PersistenceState>().Mode == "DataSet"
+        ? serviceProvider.GetRequiredService<DataSetCancionRepository>()
+        : serviceProvider.GetRequiredService<MySqlCancionRepository>());
+builder.Services.AddScoped<IUsuarioRepository>(serviceProvider =>
+    serviceProvider.GetRequiredService<PersistenceState>().Mode == "DataSet"
+        ? serviceProvider.GetRequiredService<DataSetUsuarioRepository>()
+        : serviceProvider.GetRequiredService<UsuarioRepository>());
 builder.Services.AddScoped<AuthService>();
 builder.Services.AddScoped<CancionService>();
+builder.Services.AddSingleton<CancionCsvImporter>();
+builder.Services.AddSingleton<McpCancionesTools>();
+builder.Services.AddHttpClient("llm", client => client.Timeout = TimeSpan.FromSeconds(60));
+builder.Services.AddMcpServer()
+    .WithHttpTransport()
+    .WithToolsFromAssembly();
 
 // Contraseñas de los usuarios
 builder.Services.AddScoped<IPasswordHasher<Usuario>,
     PasswordHasher<Usuario>>();
 
-// Configuración JWT (como en el ejemplo del profesor)
+// La clave debe configurarse fuera del repositorio y tener al menos 256 bits.
+string jwtKey = builder.Configuration["Jwt:Key"]
+    ?? throw new InvalidOperationException("Configura Jwt:Key mediante secretos de usuario o la variable Jwt__Key.");
+if (Encoding.UTF8.GetByteCount(jwtKey) < 32)
+{
+    throw new InvalidOperationException("Jwt:Key debe contener al menos 32 bytes.");
+}
+
 var parameters = new TokenValidationParameters
 {
     ValidateIssuer = true,
@@ -59,9 +84,7 @@ var parameters = new TokenValidationParameters
     ValidIssuer = builder.Configuration["Jwt:Issuer"],
     ValidAudience = builder.Configuration["Jwt:Audience"],
 
-    IssuerSigningKey = new SymmetricSecurityKey(
-        Encoding.UTF8.GetBytes(
-            builder.Configuration["Jwt:Key"]!))
+    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtKey))
 };
 
 // Autenticación JWT
@@ -96,7 +119,8 @@ app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseAuthorization();
 
-// Rutas de los controladores
+// Rutas de la API y del servidor MCP
 app.MapControllers();
+app.MapMcp("/mcp").RequireAuthorization();
 
 app.Run();

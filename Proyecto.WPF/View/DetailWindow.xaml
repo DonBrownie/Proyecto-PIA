@@ -67,6 +67,9 @@
 
                         <TextBlock Text="Género" Style="{StaticResource Etiqueta}"/>
                         <TextBox x:Name="txtGenero" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Álbum" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtAlbumName" Style="{StaticResource CampoTexto}"/>
                     </StackPanel>
 
                     <StackPanel Grid.Column="1">
@@ -78,6 +81,9 @@
 
                         <TextBlock Text="Popularidad (0-100)" Style="{StaticResource Etiqueta}"/>
                         <TextBox x:Name="txtPopularidad" Style="{StaticResource CampoTexto}"/>
+
+                        <TextBlock Text="Compás" Style="{StaticResource Etiqueta}"/>
+                        <TextBox x:Name="txtTimeSignature" Style="{StaticResource CampoTexto}"/>
                     </StackPanel>
                 </Grid>
 

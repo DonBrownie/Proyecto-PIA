@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Proyecto.MAUI.Pages.DetalleCancionPage" Title="Detalle">
+    <ScrollView><VerticalStackLayout Padding="16" Spacing="8">
+        <Label Text="Título" /><Entry x:Name="Titulo" />
+        <Label Text="Artista" /><Entry x:Name="Artista" />
+        <Label Text="Álbum" /><Entry x:Name="Album" />
+        <Label Text="Género" /><Entry x:Name="Genero" />
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+            <VerticalStackLayout><Label Text="Duración (ms)" /><Entry x:Name="Duracion" Keyboard="Numeric" /></VerticalStackLayout>
+            <VerticalStackLayout Grid.Column="1"><Label Text="Año" /><Entry x:Name="Anio" Keyboard="Numeric" /></VerticalStackLayout>
+        </Grid>
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+            <VerticalStackLayout><Label Text="Popularidad (0-100)" /><Entry x:Name="Popularidad" Keyboard="Numeric" /></VerticalStackLayout>
+            <VerticalStackLayout Grid.Column="1"><Label Text="Compás" /><Entry x:Name="TimeSignature" Keyboard="Numeric" /></VerticalStackLayout>
+        </Grid>
+        <Label Text="Tempo" /><Entry x:Name="Tempo" Keyboard="Numeric" />
+        <Label Text="Bailabilidad" /><Entry x:Name="Bailabilidad" Keyboard="Numeric" />
+        <Label Text="Energía" /><Entry x:Name="Energia" Keyboard="Numeric" />
+        <Label Text="Tonalidad" /><Entry x:Name="Tonalidad" Keyboard="Numeric" />
+        <Label Text="Volumen dB" /><Entry x:Name="VolumenDb" Keyboard="Numeric" />
+        <Label Text="Modo (0-1)" /><Entry x:Name="Modo" Keyboard="Numeric" />
+        <Label Text="Habla" /><Entry x:Name="Habla" Keyboard="Numeric" />
+        <Label Text="Acústica" /><Entry x:Name="Acustica" Keyboard="Numeric" />
+        <Label Text="Instrumentalidad" /><Entry x:Name="Instrumentalidad" Keyboard="Numeric" />
+        <Label Text="Directo" /><Entry x:Name="Directo" Keyboard="Numeric" />
+        <Label Text="Valencia" /><Entry x:Name="Valencia" Keyboard="Numeric" />
+        <HorizontalStackLayout Spacing="8"><CheckBox x:Name="Explicita" /><Label Text="Explícita" VerticalOptions="Center" /></HorizontalStackLayout>
+        <Label x:Name="Error" TextColor="Red" />
+        <Button Text="Guardar" Clicked="Guardar_Clicked" />
+        <Button Text="Cancelar" Clicked="Cancelar_Clicked" />
+    </VerticalStackLayout></ScrollView>
+</ContentPage>
