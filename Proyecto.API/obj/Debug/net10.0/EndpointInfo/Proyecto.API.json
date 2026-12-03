@@ -1,0 +1,649 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Proyecto.API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/auth/registro": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistroDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistroDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistroDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/canciones": {
+      "get": {
+        "tags": [
+          "Canciones"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cancion"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cancion"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cancion"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Canciones"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancionDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancionDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancionDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/canciones/{id}": {
+      "get": {
+        "tags": [
+          "Canciones"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Canciones"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancionDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancionDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancionDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Canciones"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cancion"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/persistencia/modo": {
+      "get": {
+        "tags": [
+          "Persistencia"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Persistencia"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CambiarModoDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CambiarModoDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CambiarModoDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/persistencia/importar-csv": {
+      "post": {
+        "tags": [
+          "Persistencia"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "fichero": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "fichero": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/persistencia/migrar-a-mysql": {
+      "post": {
+        "tags": [
+          "Persistencia"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CambiarModoDto": {
+        "type": "object",
+        "properties": {
+          "modo": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Cancion": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "datasetId": {
+            "type": "string",
+            "nullable": true
+          },
+          "mySqlId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "spotifyId": {
+            "type": "string",
+            "nullable": true
+          },
+          "artista": {
+            "type": "string",
+            "nullable": true
+          },
+          "titulo": {
+            "type": "string",
+            "nullable": true
+          },
+          "albumName": {
+            "type": "string",
+            "nullable": true
+          },
+          "timeSignature": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "duracionMs": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "explicita": {
+            "type": "boolean"
+          },
+          "anio": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "popularidad": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bailabilidad": {
+            "type": "number",
+            "format": "double"
+          },
+          "energia": {
+            "type": "number",
+            "format": "double"
+          },
+          "tonalidad": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "volumenDb": {
+            "type": "number",
+            "format": "double"
+          },
+          "modo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "habla": {
+            "type": "number",
+            "format": "double"
+          },
+          "acustica": {
+            "type": "number",
+            "format": "double"
+          },
+          "instrumentalidad": {
+            "type": "number",
+            "format": "double"
+          },
+          "directo": {
+            "type": "number",
+            "format": "double"
+          },
+          "valencia": {
+            "type": "number",
+            "format": "double"
+          },
+          "tempo": {
+            "type": "number",
+            "format": "double"
+          },
+          "genero": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CancionDto": {
+        "required": [
+          "artista",
+          "titulo"
+        ],
+        "type": "object",
+        "properties": {
+          "artista": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "titulo": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "spotifyId": {
+            "type": "string",
+            "nullable": true
+          },
+          "albumName": {
+            "type": "string",
+            "nullable": true
+          },
+          "timeSignature": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "duracionMs": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "explicita": {
+            "type": "boolean"
+          },
+          "anio": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "popularidad": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bailabilidad": {
+            "type": "number",
+            "format": "double"
+          },
+          "energia": {
+            "type": "number",
+            "format": "double"
+          },
+          "tonalidad": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "volumenDb": {
+            "type": "number",
+            "format": "double"
+          },
+          "modo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "habla": {
+            "type": "number",
+            "format": "double"
+          },
+          "acustica": {
+            "type": "number",
+            "format": "double"
+          },
+          "instrumentalidad": {
+            "type": "number",
+            "format": "double"
+          },
+          "directo": {
+            "type": "number",
+            "format": "double"
+          },
+          "valencia": {
+            "type": "number",
+            "format": "double"
+          },
+          "tempo": {
+            "type": "number",
+            "format": "double"
+          },
+          "genero": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginDto": {
+        "required": [
+          "contrasena",
+          "usuario"
+        ],
+        "type": "object",
+        "properties": {
+          "usuario": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "contrasena": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegistroDto": {
+        "required": [
+          "contrasena",
+          "email",
+          "usuario"
+        ],
+        "type": "object",
+        "properties": {
+          "usuario": {
+            "minLength": 3,
+            "type": "string"
+          },
+          "email": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "contrasena": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Introduce tu token JWT",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ],
+  "tags": [
+    {
+      "name": "Auth"
+    },
+    {
+      "name": "Canciones"
+    },
+    {
+      "name": "Persistencia"
+    }
+  ]
+}

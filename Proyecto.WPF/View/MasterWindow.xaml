@@ -1,0 +1,311 @@
+﻿<UserControl x:Class="Proyecto.WPF.View.MasterWindow"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="#121212">
+
+    <UserControl.Resources>
+
+        <!-- ESTILO DE BOTONES -->
+        <Style x:Key="BotonVerde" TargetType="Button">
+            <Setter Property="Background" Value="#1DB954"/>
+            <Setter Property="Foreground" Value="#121212"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Padding" Value="18,11"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="20"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#1ED760"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Opacity" Value="0.75"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- ESTILO DE LA TABLA -->
+        <Style TargetType="DataGridColumnHeader">
+            <Setter Property="Background" Value="#242424"/>
+            <Setter Property="Foreground" Value="#B3B3B3"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Padding" Value="12"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+
+        <Style TargetType="DataGridCell">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="12,10"/>
+            <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+
+            <Style.Triggers>
+
+                <!-- Canción seleccionada -->
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="#285C3B"/>
+                    <Setter Property="Foreground" Value="White"/>
+                </Trigger>
+
+                <!-- Mantener selección visible aunque pierda el foco -->
+                <Trigger Property="IsKeyboardFocusWithin" Value="True">
+                    <Setter Property="Background" Value="#285C3B"/>
+                    <Setter Property="Foreground" Value="White"/>
+                </Trigger>
+
+            </Style.Triggers>
+        </Style>
+
+        <Style TargetType="DataGridRow">
+
+            <Setter Property="Background" Value="#202020"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="MinHeight" Value="48"/>
+            <Setter Property="Foreground" Value="White"/>
+
+            <Style.Triggers>
+
+                <!-- Efecto al pasar el ratón -->
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#303030"/>
+                </Trigger>
+
+                <!-- Efecto al seleccionar -->
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="#285C3B"/>
+                    <Setter Property="Foreground" Value="White"/>
+                </Trigger>
+
+            </Style.Triggers>
+
+        </Style>
+
+        <Style TargetType="{x:Type ScrollBar}">
+            <Setter Property="Width" Value="10"/>
+            <Setter Property="Background" Value="Transparent"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type ScrollBar}">
+                        <Grid Background="Transparent">
+                            <Track x:Name="PART_Track"
+                   Orientation="{TemplateBinding Orientation}"
+                   IsDirectionReversed="True"
+                   Focusable="False">
+
+                                <Track.Thumb>
+                                    <Thumb>
+                                        <Thumb.Template>
+                                            <ControlTemplate TargetType="Thumb">
+                                                <Border x:Name="ThumbBorder"
+                                        Background="#555555"
+                                        CornerRadius="5"
+                                        Margin="2"/>
+                                                <ControlTemplate.Triggers>
+                                                    <Trigger Property="IsMouseOver"
+                                             Value="True">
+                                                        <Setter TargetName="ThumbBorder"
+                                                Property="Background"
+                                                Value="#1DB954"/>
+                                                    </Trigger>
+                                                    <Trigger Property="IsDragging"
+                                             Value="True">
+                                                        <Setter TargetName="ThumbBorder"
+                                                Property="Background"
+                                                Value="#1ED760"/>
+                                                    </Trigger>
+                                                </ControlTemplate.Triggers>
+                                            </ControlTemplate>
+                                        </Thumb.Template>
+                                    </Thumb>
+                                </Track.Thumb>
+                            </Track>
+                        </Grid>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="Orientation" Value="Horizontal">
+                                <Setter Property="Width" Value="Auto"/>
+                                <Setter Property="Height" Value="10"/>
+                            </Trigger>
+                            <Trigger Property="Orientation" Value="Vertical">
+                                <Setter Property="Width" Value="10"/>
+                                <Setter Property="Height" Value="Auto"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+    </UserControl.Resources>
+
+    <Grid Background="#121212">
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <Grid Grid.Column="0"
+          Margin="35,30">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- CABECERA -->
+            <Grid Grid.Row="0"
+                  Margin="0,0,0,30">
+
+                <StackPanel>
+                    <TextBlock Text="Tu biblioteca musical"
+                               Foreground="White"
+                               FontSize="30"
+                               FontWeight="Bold"/>
+
+                    <TextBlock Text="Administra y organiza todas tus canciones."
+                               Foreground="#A7A7A7"
+                               FontSize="13"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+
+                <Button Content="+  Nueva canción"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Center"
+                        Style="{StaticResource BotonVerde}"
+                        Click="NuevaCancion_Click"/>
+
+            </Grid>
+
+            <!-- BUSCADOR Y DESCRIPCIÓN -->
+            <Grid Grid.Row="1"
+                  Margin="0,0,0,20">
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Background="#242424"
+                        CornerRadius="20"
+                        Width="330"
+                        Height="42"
+                        HorizontalAlignment="Left">
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="40"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Text="⌕"
+                                   Foreground="#B3B3B3"
+                                   FontSize="24"
+                                   HorizontalAlignment="Center"
+                                   VerticalAlignment="Center"/>
+
+                        <TextBox x:Name="txtBuscar"
+                                 Grid.Column="1"
+                                 Background="Transparent"
+                                 Foreground="White"
+                                 BorderThickness="0"
+                                 FontSize="13"
+                                 VerticalContentAlignment="Center"
+                                 ToolTip="Buscar canción o artista"
+                                 TextChanged="Buscar_TextChanged"/>
+
+                    </Grid>
+                </Border>
+
+                <StackPanel Grid.Column="1"
+                            Orientation="Horizontal"
+                            HorizontalAlignment="Right"
+                            VerticalAlignment="Center">
+                    <Button Content="Configurar"
+                            Margin="0,0,6,0"
+                            Padding="12,9"
+                            Style="{StaticResource BotonVerde}"
+                            Click="Configuracion_Click"/>
+                    <Button Content="Editar"
+                            Margin="0,0,6,0"
+                            Padding="12,9"
+                            Style="{StaticResource BotonVerde}"
+                            Click="EditarCancion_Click"/>
+                    <Button Content="Eliminar"
+                            Padding="12,9"
+                            Style="{StaticResource BotonVerde}"
+                            Click="EliminarCancion_Click"/>
+                </StackPanel>
+
+            </Grid>
+
+            <!-- TABLA -->
+            <Border Grid.Row="2"
+                    Background="#202020"
+                    CornerRadius="12"
+                    Padding="15">
+
+                <DataGrid x:Name="dgCanciones"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          SelectionMode="Single"
+                          SelectionUnit="FullRow"
+                          Background="#202020"
+                          Foreground="White"
+                          RowBackground="#202020"
+                          AlternatingRowBackground="#242424"
+                          BorderThickness="0"
+                          HeadersVisibility="Column"
+                          GridLinesVisibility="None"
+                          CanUserAddRows="False"
+                          CanUserResizeRows="False"
+                          RowHeaderWidth="0">
+
+                    <DataGrid.Columns>
+
+                        <DataGridTextColumn Header="ID"
+                                            Binding="{Binding Id}"
+                                            Width="65"/>
+
+                        <DataGridTextColumn Header="TÍTULO"
+                                            Binding="{Binding Titulo}"
+                                            Width="*"/>
+
+                        <DataGridTextColumn Header="ARTISTA"
+                                            Binding="{Binding Artista}"
+                                            Width="*"/>
+
+                        <DataGridTextColumn Header="GÉNERO"
+                                            Binding="{Binding Genero}"
+                                            Width="140"/>
+
+                        <DataGridTextColumn Header="AÑO"
+                                            Binding="{Binding Anio}"
+                                            Width="80"/>
+
+                        <DataGridTextColumn Header="POPULARIDAD"
+                                            Binding="{Binding Popularidad}"
+                                            Width="120"/>
+
+                    </DataGrid.Columns>
+
+                </DataGrid>
+
+            </Border>
+
+        </Grid>
+    </Grid>
+</UserControl>

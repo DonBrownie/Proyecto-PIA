@@ -1,0 +1,134 @@
+﻿<Window x:Class="Proyecto.WPF.View.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:Proyecto.WPF.ViewModel"
+        Title="Spotify MCP - Login"
+        Height="620" Width="900"
+        WindowStartupLocation="CenterScreen"
+        Background="#101010">
+
+    <Window.Resources>
+
+        <Style x:Key="BotonVerde" TargetType="Button">
+            <Setter Property="Background" Value="#1ED760"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Height" Value="48"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Fondo"
+                                Background="{TemplateBinding Background}"
+                                CornerRadius="24">
+                            <ContentPresenter
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver"
+                                     Value="True">
+                                <Setter TargetName="Fondo"
+                                        Property="Background"
+                                        Value="#42E780"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+
+        <Border Width="430"
+                Background="#191919"
+                CornerRadius="18"
+                Padding="40"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+
+            <StackPanel>
+
+                <TextBlock Text="🤫"
+                           FontSize="65"
+                           Foreground="#1ED760"
+                           HorizontalAlignment="Center"/>
+
+                <TextBlock Text="Spotify MCP"
+                           FontSize="30"
+                           FontWeight="Bold"
+                           Foreground="White"
+                           HorizontalAlignment="Center"
+                           Margin="0,10,0,5"/>
+
+                <TextBlock Text="Inicia sesión para continuar"
+                           Foreground="#AAAAAA"
+                           FontSize="14"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,35"/>
+
+                <TextBlock Text="Usuario"
+                           Foreground="White"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,8"/>
+
+                <TextBox Height="45"
+                         Background="#303030"
+                         Foreground="White"
+                         CaretBrush="White"
+                         BorderBrush="#555555"
+                         Padding="12,10"
+                         FontSize="14"
+                         Text="{Binding Login.Usuario,
+                                UpdateSourceTrigger=PropertyChanged}"
+                         Margin="0,0,0,22"/>
+
+                <TextBlock Text="Contraseña"
+                           Foreground="White"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,8"/>
+
+                <PasswordBox x:Name="PasswordInput"
+                             Height="45"
+                             Background="#303030"
+                             Foreground="White"
+                             BorderBrush="#555555"
+                             Padding="12,10"
+                             FontSize="14"
+                             PasswordChanged="PasswordInput_PasswordChanged"
+                             Margin="0,0,0,25"/>
+
+                <Button Content="INICIAR SESIÓN"
+                        Style="{StaticResource BotonVerde}"
+                        Command="{Binding LoginCommand}"/>
+
+                <TextBlock Text="{Binding Mensaje}"
+                           Foreground="#FF7777"
+                           TextWrapping="Wrap"
+                           HorizontalAlignment="Center"
+                           TextAlignment="Center"
+                           Margin="0,18,0,0"/>
+
+                <TextBlock HorizontalAlignment="Center"
+                           Foreground="White"
+                           Margin="0,10,0,0">
+
+                    <Run Text="¿No tienes cuenta?"/>
+
+                    <Hyperlink 
+                            Click="Registro_Click"
+                            Foreground="#1DB954">
+                        Regístrate
+                    </Hyperlink>
+                    
+
+                </TextBlock>
+
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

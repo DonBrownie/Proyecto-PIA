@@ -1,0 +1,135 @@
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.exe
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.deps.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.runtimeconfig.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.runtimeconfig.dev.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.pdb
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\RegistroWindow.baml
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\LoginWindow.g.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\RegistroWindow.g.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF_MarkupCompile.cache
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF_MarkupCompile.lref
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\LoginWindow.baml
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.g.resources
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.AssemblyInfoInputs.cache
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.AssemblyInfo.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.csproj.CoreCompileInputs.cache
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\refint\Proyecto.WPF.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.pdb
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.genruntimeconfig.cache
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\ref\Proyecto.WPF.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.D4B4F73F.Up2Date
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\PrincipalWindow.baml
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\DetailWindow.g.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\MasterWindow.g.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\PrincipalWindow.g.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\DetailWindow.baml
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\View\MasterWindow.baml
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.deps.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.runtimeconfig.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.runtimeconfig.dev.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\appsettings.Development.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\appsettings.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\libman.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.staticwebassets.runtime.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.staticwebassets.endpoints.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.exe
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\AutoMapper.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.OpenApi.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\MySqlConnector.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.Datos.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.pdb
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.Datos.pdb
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.csproj.AssemblyReference.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\appsettings.Development.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\appsettings.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\libman.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.deps.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.runtimeconfig.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.runtimeconfig.dev.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.staticwebassets.runtime.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.staticwebassets.endpoints.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.exe
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.exe
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.deps.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.runtimeconfig.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.runtimeconfig.dev.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.WPF.pdb
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\AutoMapper.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.Extensions.AI.Abstractions.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Microsoft.OpenApi.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\ModelContextProtocol.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\ModelContextProtocol.AspNetCore.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\ModelContextProtocol.Core.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\MySqlConnector.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.Datos.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.API.pdb
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\bin\Debug\net10.0-windows\Proyecto.Datos.pdb
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.csproj.AssemblyReference.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\ConfiguracionWindow.baml
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\DetailWindow.baml
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\MasterWindow.baml
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\RegistroWindow.baml
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\ConfiguracionWindow.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\DetailWindow.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\LoginWindow.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\MasterWindow.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\PrincipalWindow.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\RegistroWindow.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF_MarkupCompile.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF_MarkupCompile.lref
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\LoginWindow.baml
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\View\PrincipalWindow.baml
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.g.resources
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.AssemblyInfoInputs.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.AssemblyInfo.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.csproj.CoreCompileInputs.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.D4B4F73F.Up2Date
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\refint\Proyecto.WPF.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.pdb
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\Proyecto.WPF.genruntimeconfig.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.WPF\obj\Debug\net10.0-windows\ref\Proyecto.WPF.dll

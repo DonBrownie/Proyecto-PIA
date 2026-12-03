@@ -1,0 +1,79 @@
+<Window x:Class="Proyecto.WPF.View.ConfiguracionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Configuración de datos"
+        Height="480"
+        Width="650"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="#121212">
+    <Window.Resources>
+        <Style x:Key="BotonVerde" TargetType="Button">
+            <Setter Property="Background" Value="#1DB954"/>
+            <Setter Property="Foreground" Value="#121212"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Padding" Value="16,10"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+        <Style x:Key="BotonOscuro" TargetType="Button" BasedOn="{StaticResource BotonVerde}">
+            <Setter Property="Background" Value="#303030"/>
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+    </Window.Resources>
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Text="Configuración de datos" Foreground="White" FontSize="28" FontWeight="Bold"/>
+            <TextBlock Text="Selecciona dónde guardar las canciones e importa tu dataset." Foreground="#B3B3B3" Margin="0,8,0,20" TextWrapping="Wrap"/>
+        </StackPanel>
+        <Border Grid.Row="1" Background="#202020" CornerRadius="10" Padding="16" Margin="0,0,0,20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" Margin="0,0,15,0">
+                    <TextBlock Text="Modo activo"
+                   Foreground="#B3B3B3"
+                   FontSize="12"/>
+
+                    <TextBlock x:Name="txtModo"
+                   Text="Cargando..."
+                   Foreground="White"
+                   FontSize="17"
+                   FontWeight="SemiBold"
+                   Margin="0,4,0,0"
+                   TextWrapping="Wrap"/>
+                </StackPanel>
+
+                <Button x:Name="btnCambiarModo"
+            Grid.Column="1"
+            Content="Cambiar modo"
+            Style="{StaticResource BotonVerde}"
+            Click="CambiarModo_Click"
+            VerticalAlignment="Center"/>
+            </Grid>
+        </Border>
+        <StackPanel Grid.Row="2">
+            <TextBlock Text="IMPORTAR DATASET DE KAGGLE" Foreground="#1DB954" FontWeight="Bold" Margin="0,0,0,8"/>
+            <TextBlock Text="Carga un fichero CSV en el modo activo (DataSet en memoria o MySQL). Se admiten columnas track_name, artists, track_genre y las características habituales de Spotify." Foreground="#B3B3B3" TextWrapping="Wrap" Margin="0,0,0,12"/>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Seleccionar archivo CSV..."
+            HorizontalAlignment="Left"
+            Style="{StaticResource BotonOscuro}"
+            Click="ImportarCsv_Click"/>
+            </StackPanel>
+            <TextBlock Text="MIGRAR DATOS" Foreground="#1DB954" FontWeight="Bold" Margin="0,24,0,8"/>
+            <TextBlock Text="Combina las canciones en memoria con MySQL; al terminar, la aplicación queda en modo MySQL. La migración no borra los registros que ya existan." Foreground="#B3B3B3" TextWrapping="Wrap" Margin="0,0,0,12"/>
+            <Button Content="Migrar DataSet a MySQL" HorizontalAlignment="Left" Style="{StaticResource BotonOscuro}" Click="Migrar_Click"/>
+        </StackPanel>
+        <TextBlock x:Name="txtEstado" Grid.Row="3" Foreground="#B3B3B3" TextWrapping="Wrap" Margin="0,18,0,0"/>
+    </Grid>
+</Window>

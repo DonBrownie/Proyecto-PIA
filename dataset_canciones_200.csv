@@ -1,0 +1,201 @@
+﻿,track_id,artists,album_name,track_name,popularity,duration_ms,explicit,danceability,energy,key,loudness,mode,speechiness,acousticness,instrumentalness,liveness,valence,tempo,time_signature,track_genre
+0,TESTTRACK000000,Luna Norte,Luces de Invierno,Canción de prueba 001,9,305750,True,0.83,0.714,4,-16.49,1,0.347,0.786,0.128,0.371,0.371,180.48,7,pop
+1,TESTTRACK000001,Mar Azul,Horizonte,Canción de prueba 002,78,274528,False,0.477,0.3,9,-9.13,1,0.376,0.632,0.758,0.297,0.971,176.11,3,rock
+2,TESTTRACK000002,The Paper Moons,Días Eléctricos,Canción de prueba 003,68,306812,True,0.497,0.139,1,-15.53,1,0.34,0.968,0.326,0.309,0.47,84.63,6,dance
+3,TESTTRACK000003,Neon Avenue,Caminos,Canción de prueba 004,46,151181,True,0.293,0.689,5,-11.01,0,0.321,0.312,0.832,0.648,0.387,97.48,7,hip-hop
+4,TESTTRACK000004,Sofia Rivera,Noche Abierta,Canción de prueba 005,24,283799,True,0.27,0.106,0,-5.41,1,0.323,0.781,0.459,0.464,0.14,74.89,6,indie
+5,TESTTRACK000005,Northbound,Pequeños Mundos,Canción de prueba 006,44,280417,True,0.58,0.773,5,-7.84,1,0.26,0.304,0.031,0.361,0.215,113.11,5,jazz
+6,TESTTRACK000006,Echo Garden,Frecuencia,Canción de prueba 007,100,324817,False,0.15,0.348,2,-13.3,0,0.26,0.784,0.664,0.337,0.814,81.71,6,classical
+7,TESTTRACK000007,Alex Sol,A Contraluz,Canción de prueba 008,33,125450,False,0.714,0.506,0,-15.42,1,0.085,0.696,0.446,0.317,0.302,141.94,5,reggaeton
+8,TESTTRACK000008,Velvet Signals,Luces de Invierno,Canción de prueba 009,61,206835,True,0.2,0.946,0,-3.46,0,0.134,0.969,0.779,0.579,0.449,95.39,6,pop
+9,TESTTRACK000009,Río Claro,Horizonte,Canción de prueba 010,8,143133,False,0.487,0.278,10,-13.1,1,0.096,0.857,0.759,0.581,0.432,141.55,5,rock
+10,TESTTRACK000010,Midnight Arcade,Días Eléctricos,Canción de prueba 011,14,260184,False,0.172,0.466,7,-17.33,0,0.162,0.145,0.103,0.478,0.171,180.27,5,dance
+11,TESTTRACK000011,Café Central,Caminos,Canción de prueba 012,99,259455,False,0.602,0.12,3,-2.66,0,0.357,0.083,0.487,0.403,0.938,134.32,5,hip-hop
+12,TESTTRACK000012,Luna Norte,Noche Abierta,Canción de prueba 013,54,233637,True,0.382,0.558,2,-10.98,0,0.375,0.896,0.14,0.452,0.109,147.39,3,indie
+13,TESTTRACK000013,Mar Azul,Pequeños Mundos,Canción de prueba 014,12,187496,False,0.718,0.776,7,-16.28,1,0.119,0.037,0.555,0.309,0.83,165.07,7,jazz
+14,TESTTRACK000014,The Paper Moons,Frecuencia,Canción de prueba 015,97,196113,False,0.347,0.553,11,-13.9,1,0.091,0.045,0.435,0.794,0.892,157.32,7,classical
+15,TESTTRACK000015,Neon Avenue,A Contraluz,Canción de prueba 016,85,333791,False,0.541,0.378,10,-5.65,0,0.181,0.094,0.747,0.225,0.937,91.33,6,reggaeton
+16,TESTTRACK000016,Sofia Rivera,Luces de Invierno,Canción de prueba 017,3,149462,False,0.23,0.258,9,-8.41,1,0.104,0.31,0.777,0.778,0.501,78.71,7,pop
+17,TESTTRACK000017,Northbound,Horizonte,Canción de prueba 018,94,123344,False,0.212,0.696,1,-16.05,0,0.319,0.581,0.2,0.647,0.715,156.07,5,rock
+18,TESTTRACK000018,Echo Garden,Días Eléctricos,Canción de prueba 019,83,151453,False,0.888,0.45,0,-13.18,0,0.305,0.956,0.286,0.741,0.025,132.18,5,dance
+19,TESTTRACK000019,Alex Sol,Caminos,Canción de prueba 020,14,272154,True,0.219,0.469,0,-2.54,0,0.421,0.804,0.467,0.632,0.018,74.19,5,hip-hop
+20,TESTTRACK000020,Velvet Signals,Noche Abierta,Canción de prueba 021,29,319063,False,0.298,0.567,9,-8.3,1,0.279,0.413,0.374,0.352,0.652,172.77,7,indie
+21,TESTTRACK000021,Río Claro,Pequeños Mundos,Canción de prueba 022,27,228935,True,0.301,0.756,2,-4.93,1,0.049,0.594,0.146,0.663,0.31,78.7,3,jazz
+22,TESTTRACK000022,Midnight Arcade,Frecuencia,Canción de prueba 023,92,341033,True,0.342,0.235,1,-16.15,1,0.044,0.175,0.053,0.481,0.681,111.17,3,classical
+23,TESTTRACK000023,Café Central,A Contraluz,Canción de prueba 024,83,196318,True,0.844,0.849,5,-17.3,0,0.122,0.249,0.571,0.345,0.049,108.57,3,reggaeton
+24,TESTTRACK000024,Luna Norte,Luces de Invierno,Canción de prueba 025,93,245701,True,0.808,0.146,0,-3.2,1,0.383,0.903,0.98,0.646,0.779,143.52,3,pop
+25,TESTTRACK000025,Mar Azul,Horizonte,Canción de prueba 026,62,306959,True,0.556,0.553,0,-4.28,1,0.186,0.64,0.266,0.129,0.478,114.2,5,rock
+26,TESTTRACK000026,The Paper Moons,Días Eléctricos,Canción de prueba 027,61,175817,False,0.411,0.388,3,-11.93,0,0.148,0.949,0.916,0.395,0.328,129.61,6,dance
+27,TESTTRACK000027,Neon Avenue,Caminos,Canción de prueba 028,97,323655,False,0.784,0.569,7,-7.87,0,0.336,0.202,0.695,0.691,0.132,139.87,4,hip-hop
+28,TESTTRACK000028,Sofia Rivera,Noche Abierta,Canción de prueba 029,64,142823,True,0.172,0.924,8,-15.8,1,0.364,0.594,0.783,0.64,0.946,92.94,7,indie
+29,TESTTRACK000029,Northbound,Pequeños Mundos,Canción de prueba 030,72,261618,False,0.624,0.251,0,-8.96,0,0.22,0.523,0.764,0.643,0.492,137.95,5,jazz
+30,TESTTRACK000030,Echo Garden,Frecuencia,Canción de prueba 031,14,343497,True,0.2,0.177,0,-7.47,1,0.353,0.671,0.334,0.721,0.763,95.17,5,classical
+31,TESTTRACK000031,Alex Sol,A Contraluz,Canción de prueba 032,80,207406,True,0.234,0.23,3,-3.02,1,0.185,0.73,0.553,0.75,0.78,122.32,5,reggaeton
+32,TESTTRACK000032,Velvet Signals,Luces de Invierno,Canción de prueba 033,14,210326,True,0.71,0.937,11,-16.1,0,0.294,0.122,0.588,0.555,0.012,119.06,7,pop
+33,TESTTRACK000033,Río Claro,Horizonte,Canción de prueba 034,72,318096,False,0.49,0.489,2,-13.17,1,0.356,0.111,0.997,0.706,0.284,168.8,7,rock
+34,TESTTRACK000034,Midnight Arcade,Días Eléctricos,Canción de prueba 035,4,145540,True,0.666,0.672,11,-16.55,1,0.032,0.241,0.143,0.626,0.198,178.38,7,dance
+35,TESTTRACK000035,Café Central,Caminos,Canción de prueba 036,29,277505,True,0.105,0.145,-1,-8.31,1,0.123,0.849,0.057,0.645,0.928,160.37,7,hip-hop
+36,TESTTRACK000036,Luna Norte,Noche Abierta,Canción de prueba 037,85,287549,True,0.134,0.278,9,-16.0,1,0.34,0.63,0.851,0.141,0.735,85.1,5,indie
+37,TESTTRACK000037,Mar Azul,Pequeños Mundos,Canción de prueba 038,1,184982,False,0.933,0.638,8,-17.13,0,0.038,0.884,0.71,0.155,0.092,83.86,6,jazz
+38,TESTTRACK000038,The Paper Moons,Frecuencia,Canción de prueba 039,38,355207,True,0.766,0.66,4,-8.84,0,0.427,0.301,0.578,0.566,0.649,182.28,3,classical
+39,TESTTRACK000039,Neon Avenue,A Contraluz,Canción de prueba 040,15,155625,False,0.443,0.517,5,-16.09,1,0.14,0.305,0.428,0.497,0.635,113.54,3,reggaeton
+40,TESTTRACK000040,Sofia Rivera,Luces de Invierno,Canción de prueba 041,15,218108,True,0.6,0.379,1,-17.42,0,0.224,0.226,0.572,0.461,0.702,144.23,5,pop
+41,TESTTRACK000041,Northbound,Horizonte,Canción de prueba 042,59,276584,True,0.769,0.583,3,-11.1,1,0.175,0.513,0.737,0.711,0.921,125.47,6,rock
+42,TESTTRACK000042,Echo Garden,Días Eléctricos,Canción de prueba 043,74,244866,False,0.367,0.837,9,-10.09,0,0.051,0.842,0.056,0.239,0.334,82.49,3,dance
+43,TESTTRACK000043,Alex Sol,Caminos,Canción de prueba 044,73,195334,False,0.112,0.828,8,-4.3,0,0.086,0.601,0.12,0.305,0.958,189.41,4,hip-hop
+44,TESTTRACK000044,Velvet Signals,Noche Abierta,Canción de prueba 045,45,305305,False,0.685,0.721,3,-11.79,1,0.025,0.209,0.525,0.148,0.166,168.72,6,indie
+45,TESTTRACK000045,Río Claro,Pequeños Mundos,Canción de prueba 046,92,357392,True,0.813,0.971,6,-15.73,1,0.189,0.08,0.755,0.358,0.469,79.59,5,jazz
+46,TESTTRACK000046,Midnight Arcade,Frecuencia,Canción de prueba 047,30,163422,False,0.138,0.305,10,-13.33,0,0.272,0.493,0.084,0.21,0.844,142.89,5,classical
+47,TESTTRACK000047,Café Central,A Contraluz,Canción de prueba 048,56,275796,False,0.748,0.151,7,-12.13,1,0.166,0.844,0.483,0.62,0.852,125.62,5,reggaeton
+48,TESTTRACK000048,Luna Norte,Luces de Invierno,Canción de prueba 049,43,338293,False,0.823,0.4,6,-10.02,1,0.065,0.399,0.917,0.512,0.178,104.05,5,pop
+49,TESTTRACK000049,Mar Azul,Horizonte,Canción de prueba 050,31,165984,False,0.888,0.494,-1,-13.08,0,0.023,0.278,0.703,0.514,0.982,140.65,5,rock
+50,TESTTRACK000050,The Paper Moons,Días Eléctricos,Canción de prueba 051,88,234601,True,0.868,0.734,8,-2.59,1,0.393,0.114,0.732,0.363,0.553,145.03,6,dance
+51,TESTTRACK000051,Neon Avenue,Caminos,Canción de prueba 052,42,352756,False,0.345,0.746,11,-6.0,1,0.073,0.041,0.777,0.402,0.986,120.45,4,hip-hop
+52,TESTTRACK000052,Sofia Rivera,Noche Abierta,Canción de prueba 053,32,354701,False,0.775,0.175,4,-9.11,1,0.418,0.823,0.037,0.311,0.049,74.21,7,indie
+53,TESTTRACK000053,Northbound,Pequeños Mundos,Canción de prueba 054,94,282074,True,0.758,0.862,8,-6.17,0,0.041,0.235,0.622,0.689,0.005,126.9,7,jazz
+54,TESTTRACK000054,Echo Garden,Frecuencia,Canción de prueba 055,26,282549,True,0.441,0.888,-1,-7.25,0,0.387,0.348,0.853,0.253,0.59,111.6,4,classical
+55,TESTTRACK000055,Alex Sol,A Contraluz,Canción de prueba 056,11,185958,True,0.259,0.175,10,-12.53,0,0.367,0.999,0.296,0.338,0.137,134.73,6,reggaeton
+56,TESTTRACK000056,Velvet Signals,Luces de Invierno,Canción de prueba 057,18,359420,True,0.606,0.445,8,-3.36,0,0.078,0.365,0.067,0.178,0.018,118.93,5,pop
+57,TESTTRACK000057,Río Claro,Horizonte,Canción de prueba 058,97,272290,True,0.457,0.944,3,-5.97,1,0.142,0.897,0.235,0.274,0.909,128.84,5,rock
+58,TESTTRACK000058,Midnight Arcade,Días Eléctricos,Canción de prueba 059,99,298157,False,0.655,0.363,6,-14.14,0,0.087,0.874,0.283,0.458,0.792,161.9,4,dance
+59,TESTTRACK000059,Café Central,Caminos,Canción de prueba 060,64,225213,True,0.945,0.694,5,-4.97,1,0.359,0.185,0.562,0.099,0.653,184.2,7,hip-hop
+60,TESTTRACK000060,Luna Norte,Noche Abierta,Canción de prueba 061,78,243056,True,0.13,0.945,4,-16.35,0,0.126,0.066,0.455,0.423,0.313,66.62,3,indie
+61,TESTTRACK000061,Mar Azul,Pequeños Mundos,Canción de prueba 062,86,146784,True,0.151,0.714,3,-14.69,1,0.189,0.417,0.002,0.107,0.863,60.16,4,jazz
+62,TESTTRACK000062,The Paper Moons,Frecuencia,Canción de prueba 063,11,241960,False,0.383,0.48,5,-5.51,0,0.132,0.322,0.242,0.394,0.683,89.67,7,classical
+63,TESTTRACK000063,Neon Avenue,A Contraluz,Canción de prueba 064,75,199376,False,0.141,0.505,11,-6.62,0,0.04,0.138,0.919,0.027,0.188,64.07,3,reggaeton
+64,TESTTRACK000064,Sofia Rivera,Luces de Invierno,Canción de prueba 065,15,146551,True,0.305,0.601,7,-8.56,1,0.022,0.853,0.619,0.147,0.773,171.21,7,pop
+65,TESTTRACK000065,Northbound,Horizonte,Canción de prueba 066,29,181023,False,0.486,0.631,10,-2.25,0,0.37,0.318,0.799,0.489,0.216,113.82,4,rock
+66,TESTTRACK000066,Echo Garden,Días Eléctricos,Canción de prueba 067,64,196232,True,0.125,0.405,0,-17.7,1,0.332,0.708,0.739,0.267,0.89,137.2,3,dance
+67,TESTTRACK000067,Alex Sol,Caminos,Canción de prueba 068,23,150246,True,0.689,0.252,0,-9.88,0,0.022,0.017,0.993,0.476,0.127,176.65,7,hip-hop
+68,TESTTRACK000068,Velvet Signals,Noche Abierta,Canción de prueba 069,9,331292,False,0.629,0.34,5,-17.19,0,0.147,0.664,0.836,0.034,0.596,90.07,5,indie
+69,TESTTRACK000069,Río Claro,Pequeños Mundos,Canción de prueba 070,85,329734,True,0.619,0.587,2,-11.66,1,0.332,0.567,0.758,0.787,0.419,126.9,6,jazz
+70,TESTTRACK000070,Midnight Arcade,Frecuencia,Canción de prueba 071,95,122992,False,0.542,0.459,9,-16.49,1,0.19,0.683,0.149,0.77,0.178,85.94,7,classical
+71,TESTTRACK000071,Café Central,A Contraluz,Canción de prueba 072,92,326156,True,0.28,0.513,10,-6.26,1,0.183,0.517,0.742,0.59,0.783,134.09,7,reggaeton
+72,TESTTRACK000072,Luna Norte,Luces de Invierno,Canción de prueba 073,44,145107,True,0.836,0.802,10,-16.4,0,0.34,0.023,0.979,0.314,0.719,175.38,4,pop
+73,TESTTRACK000073,Mar Azul,Horizonte,Canción de prueba 074,63,214711,True,0.617,0.611,3,-11.45,0,0.422,0.468,0.197,0.314,0.394,77.04,6,rock
+74,TESTTRACK000074,The Paper Moons,Días Eléctricos,Canción de prueba 075,33,159089,False,0.389,0.94,7,-14.1,0,0.344,0.881,0.278,0.178,0.186,127.86,3,dance
+75,TESTTRACK000075,Neon Avenue,Caminos,Canción de prueba 076,5,232420,False,0.138,0.524,2,-2.65,0,0.233,0.111,0.252,0.25,0.765,173.97,6,hip-hop
+76,TESTTRACK000076,Sofia Rivera,Noche Abierta,Canción de prueba 077,78,336394,False,0.935,0.939,11,-16.85,0,0.151,0.553,0.097,0.68,0.617,130.51,3,indie
+77,TESTTRACK000077,Northbound,Pequeños Mundos,Canción de prueba 078,52,159674,False,0.236,0.85,2,-8.65,1,0.147,0.371,0.405,0.613,0.772,86.89,6,jazz
+78,TESTTRACK000078,Echo Garden,Frecuencia,Canción de prueba 079,60,345970,False,0.862,0.188,0,-13.77,0,0.097,0.414,0.45,0.211,0.71,170.67,7,classical
+79,TESTTRACK000079,Alex Sol,A Contraluz,Canción de prueba 080,58,329898,True,0.551,0.319,3,-14.08,0,0.424,0.888,0.777,0.424,0.491,128.87,3,reggaeton
+80,TESTTRACK000080,Velvet Signals,Luces de Invierno,Canción de prueba 081,39,248776,True,0.212,0.211,4,-2.76,0,0.43,0.164,0.554,0.182,0.253,63.91,5,pop
+81,TESTTRACK000081,Río Claro,Horizonte,Canción de prueba 082,38,148548,False,0.373,0.635,10,-10.56,1,0.249,0.187,0.989,0.658,0.742,120.94,5,rock
+82,TESTTRACK000082,Midnight Arcade,Días Eléctricos,Canción de prueba 083,84,156690,True,0.39,0.144,10,-12.52,0,0.288,0.751,0.794,0.185,0.924,116.94,6,dance
+83,TESTTRACK000083,Café Central,Caminos,Canción de prueba 084,29,273363,True,0.944,0.347,-1,-17.01,0,0.075,0.152,0.632,0.326,0.922,101.49,5,hip-hop
+84,TESTTRACK000084,Luna Norte,Noche Abierta,Canción de prueba 085,41,294283,True,0.661,0.628,4,-10.44,1,0.167,0.177,0.678,0.68,0.04,118.45,7,indie
+85,TESTTRACK000085,Mar Azul,Pequeños Mundos,Canción de prueba 086,29,334197,True,0.943,0.568,8,-7.44,0,0.427,0.366,0.739,0.334,0.562,153.57,4,jazz
+86,TESTTRACK000086,The Paper Moons,Frecuencia,Canción de prueba 087,59,242144,True,0.456,0.669,10,-12.52,1,0.209,0.126,0.092,0.541,0.656,146.18,5,classical
+87,TESTTRACK000087,Neon Avenue,A Contraluz,Canción de prueba 088,30,124743,True,0.268,0.785,3,-4.23,1,0.307,0.129,0.275,0.128,0.284,147.72,4,reggaeton
+88,TESTTRACK000088,Sofia Rivera,Luces de Invierno,Canción de prueba 089,92,338479,True,0.561,0.717,1,-2.75,1,0.13,0.625,0.32,0.781,0.4,149.11,6,pop
+89,TESTTRACK000089,Northbound,Horizonte,Canción de prueba 090,54,125574,True,0.844,0.637,4,-10.9,0,0.387,0.322,0.545,0.402,0.632,103.43,7,rock
+90,TESTTRACK000090,Echo Garden,Días Eléctricos,Canción de prueba 091,81,178609,False,0.885,0.842,10,-2.35,0,0.349,0.763,0.481,0.376,0.24,143.83,6,dance
+91,TESTTRACK000091,Alex Sol,Caminos,Canción de prueba 092,64,189437,False,0.598,0.461,2,-14.5,1,0.39,0.168,0.008,0.282,0.798,169.09,7,hip-hop
+92,TESTTRACK000092,Velvet Signals,Noche Abierta,Canción de prueba 093,23,153199,True,0.198,0.443,9,-2.02,0,0.086,0.423,0.62,0.748,0.981,69.05,3,indie
+93,TESTTRACK000093,Río Claro,Pequeños Mundos,Canción de prueba 094,94,153119,True,0.33,0.879,9,-7.38,0,0.378,0.176,0.423,0.451,0.501,149.2,3,jazz
+94,TESTTRACK000094,Midnight Arcade,Frecuencia,Canción de prueba 095,80,276645,False,0.95,0.554,11,-16.48,1,0.44,0.318,0.461,0.351,0.051,147.39,6,classical
+95,TESTTRACK000095,Café Central,A Contraluz,Canción de prueba 096,77,204801,False,0.807,0.823,9,-11.33,0,0.342,0.801,0.491,0.717,0.144,174.28,4,reggaeton
+96,TESTTRACK000096,Luna Norte,Luces de Invierno,Canción de prueba 097,92,143062,False,0.554,0.159,0,-17.16,0,0.208,0.775,0.035,0.529,0.823,81.84,3,pop
+97,TESTTRACK000097,Mar Azul,Horizonte,Canción de prueba 098,2,155247,False,0.8,0.574,10,-4.89,0,0.19,0.738,0.257,0.607,0.504,157.53,3,rock
+98,TESTTRACK000098,The Paper Moons,Días Eléctricos,Canción de prueba 099,72,231523,False,0.286,0.283,3,-5.98,1,0.057,0.176,0.175,0.662,0.399,188.75,3,dance
+99,TESTTRACK000099,Neon Avenue,Caminos,Canción de prueba 100,86,152930,True,0.481,0.446,7,-4.0,1,0.395,0.192,0.221,0.532,0.289,155.51,7,hip-hop
+100,TESTTRACK000100,Sofia Rivera,Noche Abierta,Canción de prueba 101,0,255941,True,0.804,0.725,6,-17.57,1,0.279,0.486,0.26,0.347,0.758,167.46,3,indie
+101,TESTTRACK000101,Northbound,Pequeños Mundos,Canción de prueba 102,35,254694,False,0.33,0.559,4,-12.96,0,0.311,0.066,0.001,0.186,0.895,144.02,5,jazz
+102,TESTTRACK000102,Echo Garden,Frecuencia,Canción de prueba 103,78,161270,True,0.499,0.519,10,-3.03,0,0.113,0.586,0.195,0.55,0.214,72.89,3,classical
+103,TESTTRACK000103,Alex Sol,A Contraluz,Canción de prueba 104,41,169676,False,0.25,0.219,4,-4.24,0,0.175,0.055,0.357,0.227,0.61,86.7,4,reggaeton
+104,TESTTRACK000104,Velvet Signals,Luces de Invierno,Canción de prueba 105,80,333208,False,0.185,0.195,11,-16.15,0,0.072,0.852,0.754,0.659,0.526,189.57,6,pop
+105,TESTTRACK000105,Río Claro,Horizonte,Canción de prueba 106,44,130602,False,0.375,0.935,4,-8.77,1,0.093,0.979,0.499,0.405,0.971,109.5,7,rock
+106,TESTTRACK000106,Midnight Arcade,Días Eléctricos,Canción de prueba 107,81,215406,True,0.209,0.383,6,-14.91,1,0.392,0.589,0.359,0.339,0.432,142.31,3,dance
+107,TESTTRACK000107,Café Central,Caminos,Canción de prueba 108,38,342425,True,0.433,0.39,11,-10.78,1,0.219,0.659,0.554,0.27,0.346,109.22,5,hip-hop
+108,TESTTRACK000108,Luna Norte,Noche Abierta,Canción de prueba 109,53,142713,False,0.715,0.442,1,-14.57,1,0.345,0.257,0.827,0.743,0.597,146.96,5,indie
+109,TESTTRACK000109,Mar Azul,Pequeños Mundos,Canción de prueba 110,100,132618,True,0.434,0.913,11,-8.74,1,0.037,0.68,0.563,0.041,0.743,170.78,3,jazz
+110,TESTTRACK000110,The Paper Moons,Frecuencia,Canción de prueba 111,24,239140,False,0.105,0.792,5,-12.71,1,0.18,0.565,0.27,0.145,0.775,124.56,7,classical
+111,TESTTRACK000111,Neon Avenue,A Contraluz,Canción de prueba 112,21,248757,False,0.919,0.853,11,-15.0,1,0.398,0.374,0.101,0.653,0.482,133.37,5,reggaeton
+112,TESTTRACK000112,Sofia Rivera,Luces de Invierno,Canción de prueba 113,64,355715,True,0.461,0.426,6,-11.32,0,0.362,0.838,0.284,0.257,0.874,63.12,3,pop
+113,TESTTRACK000113,Northbound,Horizonte,Canción de prueba 114,94,244910,True,0.687,0.244,5,-7.31,0,0.286,0.04,0.462,0.427,0.214,78.15,4,rock
+114,TESTTRACK000114,Echo Garden,Días Eléctricos,Canción de prueba 115,57,165234,False,0.182,0.934,3,-11.52,0,0.439,0.081,0.652,0.7,0.634,115.77,7,dance
+115,TESTTRACK000115,Alex Sol,Caminos,Canción de prueba 116,13,223458,False,0.554,0.974,-1,-2.66,1,0.323,0.302,0.903,0.055,0.936,168.87,3,hip-hop
+116,TESTTRACK000116,Velvet Signals,Noche Abierta,Canción de prueba 117,92,148201,False,0.81,0.237,-1,-9.44,0,0.264,0.397,0.445,0.069,0.969,100.39,7,indie
+117,TESTTRACK000117,Río Claro,Pequeños Mundos,Canción de prueba 118,79,165447,True,0.92,0.183,2,-4.12,0,0.377,0.976,0.842,0.756,0.127,163.45,6,jazz
+118,TESTTRACK000118,Midnight Arcade,Frecuencia,Canción de prueba 119,30,250962,False,0.864,0.955,6,-6.72,1,0.216,0.386,0.362,0.325,0.09,70.07,5,classical
+119,TESTTRACK000119,Café Central,A Contraluz,Canción de prueba 120,57,307169,True,0.891,0.639,4,-17.44,0,0.109,0.976,0.219,0.422,0.936,187.04,3,reggaeton
+120,TESTTRACK000120,Luna Norte,Luces de Invierno,Canción de prueba 121,4,176726,True,0.231,0.156,-1,-14.88,0,0.412,0.537,0.626,0.177,0.801,140.31,5,pop
+121,TESTTRACK000121,Mar Azul,Horizonte,Canción de prueba 122,65,327393,True,0.396,0.18,11,-14.39,0,0.427,0.378,0.771,0.442,0.183,101.7,5,rock
+122,TESTTRACK000122,The Paper Moons,Días Eléctricos,Canción de prueba 123,18,276766,False,0.47,0.301,7,-6.45,1,0.423,0.188,0.107,0.408,0.52,126.07,3,dance
+123,TESTTRACK000123,Neon Avenue,Caminos,Canción de prueba 124,94,224800,False,0.513,0.521,11,-11.25,1,0.275,0.228,0.638,0.06,0.981,120.97,3,hip-hop
+124,TESTTRACK000124,Sofia Rivera,Noche Abierta,Canción de prueba 125,49,335222,False,0.151,0.824,5,-7.63,1,0.204,0.638,0.856,0.512,0.348,146.13,6,indie
+125,TESTTRACK000125,Northbound,Pequeños Mundos,Canción de prueba 126,78,281245,True,0.415,0.474,11,-5.01,0,0.337,0.46,0.215,0.601,0.131,85.82,5,jazz
+126,TESTTRACK000126,Echo Garden,Frecuencia,Canción de prueba 127,37,270438,False,0.86,0.34,8,-16.23,0,0.086,0.198,0.291,0.433,0.883,158.87,7,classical
+127,TESTTRACK000127,Alex Sol,A Contraluz,Canción de prueba 128,17,289958,True,0.404,0.521,1,-15.64,0,0.153,0.127,0.55,0.57,0.07,122.55,4,reggaeton
+128,TESTTRACK000128,Velvet Signals,Luces de Invierno,Canción de prueba 129,24,307731,True,0.793,0.494,8,-4.87,0,0.175,0.176,0.467,0.326,0.241,157.73,4,pop
+129,TESTTRACK000129,Río Claro,Horizonte,Canción de prueba 130,17,195323,False,0.211,0.486,2,-13.15,1,0.121,0.763,0.93,0.408,0.643,172.73,4,rock
+130,TESTTRACK000130,Midnight Arcade,Días Eléctricos,Canción de prueba 131,62,359720,False,0.856,0.9,6,-5.34,0,0.055,0.016,0.477,0.406,0.407,133.86,5,dance
+131,TESTTRACK000131,Café Central,Caminos,Canción de prueba 132,77,252519,True,0.192,0.298,9,-5.31,0,0.448,0.873,0.89,0.265,0.402,94.85,7,hip-hop
+132,TESTTRACK000132,Luna Norte,Noche Abierta,Canción de prueba 133,83,265512,True,0.393,0.59,11,-13.26,0,0.104,0.058,0.949,0.334,0.834,148.57,3,indie
+133,TESTTRACK000133,Mar Azul,Pequeños Mundos,Canción de prueba 134,67,166061,True,0.79,0.333,1,-3.39,1,0.311,0.814,0.235,0.235,0.965,94.4,3,jazz
+134,TESTTRACK000134,The Paper Moons,Frecuencia,Canción de prueba 135,0,223190,True,0.315,0.783,4,-5.65,1,0.379,0.213,0.004,0.466,0.994,65.02,4,classical
+135,TESTTRACK000135,Neon Avenue,A Contraluz,Canción de prueba 136,21,169919,True,0.788,0.178,5,-11.68,0,0.18,0.189,0.195,0.34,0.479,172.04,6,reggaeton
+136,TESTTRACK000136,Sofia Rivera,Luces de Invierno,Canción de prueba 137,53,274141,True,0.936,0.462,7,-11.55,0,0.126,0.73,0.755,0.096,0.468,86.07,7,pop
+137,TESTTRACK000137,Northbound,Horizonte,Canción de prueba 138,17,164490,False,0.346,0.801,5,-3.48,1,0.134,0.274,0.255,0.125,0.944,112.27,7,rock
+138,TESTTRACK000138,Echo Garden,Días Eléctricos,Canción de prueba 139,93,173925,False,0.439,0.131,10,-15.41,1,0.357,0.211,0.917,0.684,0.848,89.6,6,dance
+139,TESTTRACK000139,Alex Sol,Caminos,Canción de prueba 140,52,132128,True,0.36,0.645,10,-5.84,1,0.356,0.939,0.728,0.364,0.877,128.57,3,hip-hop
+140,TESTTRACK000140,Velvet Signals,Noche Abierta,Canción de prueba 141,99,298745,False,0.737,0.353,9,-16.11,1,0.236,0.505,0.583,0.328,0.787,178.71,4,indie
+141,TESTTRACK000141,Río Claro,Pequeños Mundos,Canción de prueba 142,80,179214,True,0.676,0.56,8,-14.98,0,0.433,0.722,0.918,0.788,0.352,142.97,6,jazz
+142,TESTTRACK000142,Midnight Arcade,Frecuencia,Canción de prueba 143,66,233744,False,0.18,0.463,11,-3.99,0,0.359,0.383,0.98,0.709,0.301,160.13,4,classical
+143,TESTTRACK000143,Café Central,A Contraluz,Canción de prueba 144,20,200845,False,0.66,0.83,6,-17.61,0,0.326,0.564,0.496,0.063,0.348,172.46,4,reggaeton
+144,TESTTRACK000144,Luna Norte,Luces de Invierno,Canción de prueba 145,75,127414,True,0.903,0.145,4,-6.0,1,0.393,0.746,0.886,0.188,0.531,161.31,4,pop
+145,TESTTRACK000145,Mar Azul,Horizonte,Canción de prueba 146,80,178968,True,0.123,0.943,1,-6.64,0,0.34,0.532,0.476,0.371,0.64,86.2,6,rock
+146,TESTTRACK000146,The Paper Moons,Días Eléctricos,Canción de prueba 147,1,333134,True,0.397,0.609,9,-15.74,0,0.408,0.922,0.332,0.152,0.212,71.7,7,dance
+147,TESTTRACK000147,Neon Avenue,Caminos,Canción de prueba 148,18,148826,False,0.941,0.165,-1,-15.88,1,0.27,0.774,0.631,0.708,0.638,127.88,7,hip-hop
+148,TESTTRACK000148,Sofia Rivera,Noche Abierta,Canción de prueba 149,94,291060,False,0.394,0.512,4,-15.28,0,0.132,0.154,0.246,0.677,0.33,149.19,6,indie
+149,TESTTRACK000149,Northbound,Pequeños Mundos,Canción de prueba 150,65,325539,True,0.75,0.371,0,-14.53,0,0.411,0.295,0.569,0.246,0.554,140.84,6,jazz
+150,TESTTRACK000150,Echo Garden,Frecuencia,Canción de prueba 151,44,266481,False,0.215,0.71,7,-7.2,1,0.052,0.447,0.409,0.088,0.222,117.33,6,classical
+151,TESTTRACK000151,Alex Sol,A Contraluz,Canción de prueba 152,84,298298,True,0.805,0.58,2,-5.83,1,0.235,0.62,0.928,0.404,0.529,138.26,5,reggaeton
+152,TESTTRACK000152,Velvet Signals,Luces de Invierno,Canción de prueba 153,100,297004,False,0.538,0.524,-1,-3.25,0,0.221,0.962,0.451,0.161,0.217,72.37,5,pop
+153,TESTTRACK000153,Río Claro,Horizonte,Canción de prueba 154,59,120136,True,0.754,0.745,4,-17.49,0,0.086,0.941,0.167,0.509,0.326,143.4,5,rock
+154,TESTTRACK000154,Midnight Arcade,Días Eléctricos,Canción de prueba 155,31,218942,False,0.296,0.897,8,-10.0,0,0.385,0.999,0.224,0.244,0.25,94.17,6,dance
+155,TESTTRACK000155,Café Central,Caminos,Canción de prueba 156,64,259787,True,0.942,0.564,11,-7.78,1,0.421,0.204,0.529,0.67,0.303,117.18,7,hip-hop
+156,TESTTRACK000156,Luna Norte,Noche Abierta,Canción de prueba 157,24,356550,False,0.87,0.803,11,-13.69,0,0.255,0.561,0.506,0.517,0.408,157.39,4,indie
+157,TESTTRACK000157,Mar Azul,Pequeños Mundos,Canción de prueba 158,81,200052,False,0.208,0.266,3,-4.39,1,0.118,0.759,0.554,0.037,0.316,83.01,5,jazz
+158,TESTTRACK000158,The Paper Moons,Frecuencia,Canción de prueba 159,25,277410,True,0.155,0.148,2,-8.69,1,0.385,0.155,0.607,0.367,0.443,69.33,3,classical
+159,TESTTRACK000159,Neon Avenue,A Contraluz,Canción de prueba 160,45,312661,True,0.109,0.257,10,-3.54,0,0.085,0.203,0.66,0.585,0.599,183.91,5,reggaeton
+160,TESTTRACK000160,Sofia Rivera,Luces de Invierno,Canción de prueba 161,87,238575,True,0.506,0.417,2,-14.41,1,0.171,0.711,0.018,0.363,0.644,139.35,3,pop
+161,TESTTRACK000161,Northbound,Horizonte,Canción de prueba 162,63,306396,True,0.705,0.19,9,-10.4,1,0.126,0.043,0.224,0.375,0.414,82.97,6,rock
+162,TESTTRACK000162,Echo Garden,Días Eléctricos,Canción de prueba 163,14,317860,True,0.271,0.918,11,-17.71,0,0.429,0.012,0.763,0.777,0.906,186.19,7,dance
+163,TESTTRACK000163,Alex Sol,Caminos,Canción de prueba 164,19,252078,True,0.822,0.64,0,-8.16,0,0.266,0.154,0.74,0.079,0.73,170.37,5,hip-hop
+164,TESTTRACK000164,Velvet Signals,Noche Abierta,Canción de prueba 165,52,233392,True,0.365,0.953,5,-6.27,0,0.095,0.22,0.464,0.755,0.734,87.98,4,indie
+165,TESTTRACK000165,Río Claro,Pequeños Mundos,Canción de prueba 166,95,326295,True,0.824,0.313,3,-8.1,0,0.131,0.693,0.987,0.137,0.088,147.65,7,jazz
+166,TESTTRACK000166,Midnight Arcade,Frecuencia,Canción de prueba 167,86,201536,False,0.504,0.763,-1,-13.44,1,0.384,0.52,0.843,0.368,0.953,144.6,4,classical
+167,TESTTRACK000167,Café Central,A Contraluz,Canción de prueba 168,19,147815,False,0.516,0.225,10,-15.56,0,0.04,0.287,0.14,0.364,0.414,127.84,6,reggaeton
+168,TESTTRACK000168,Luna Norte,Luces de Invierno,Canción de prueba 169,27,187112,False,0.622,0.429,-1,-7.58,1,0.026,0.248,0.457,0.327,0.81,109.12,3,pop
+169,TESTTRACK000169,Mar Azul,Horizonte,Canción de prueba 170,85,247306,False,0.119,0.553,6,-12.48,1,0.063,0.783,0.942,0.037,0.601,159.3,5,rock
+170,TESTTRACK000170,The Paper Moons,Días Eléctricos,Canción de prueba 171,91,188354,True,0.638,0.918,9,-2.3,1,0.211,0.547,0.147,0.282,0.988,62.11,3,dance
+171,TESTTRACK000171,Neon Avenue,Caminos,Canción de prueba 172,7,228602,False,0.375,0.522,9,-2.35,0,0.076,0.052,0.945,0.227,0.504,71.79,5,hip-hop
+172,TESTTRACK000172,Sofia Rivera,Noche Abierta,Canción de prueba 173,55,221677,False,0.527,0.955,11,-13.86,1,0.39,0.448,0.279,0.687,0.39,128.99,5,indie
+173,TESTTRACK000173,Northbound,Pequeños Mundos,Canción de prueba 174,92,354367,False,0.356,0.127,1,-11.73,1,0.312,0.181,0.675,0.226,0.355,105.35,4,jazz
+174,TESTTRACK000174,Echo Garden,Frecuencia,Canción de prueba 175,30,292021,False,0.407,0.85,5,-8.85,0,0.407,0.343,0.039,0.406,0.124,91.0,4,classical
+175,TESTTRACK000175,Alex Sol,A Contraluz,Canción de prueba 176,68,299307,False,0.786,0.924,0,-8.3,0,0.327,0.993,0.342,0.147,0.519,129.32,6,reggaeton
+176,TESTTRACK000176,Velvet Signals,Luces de Invierno,Canción de prueba 177,78,162699,False,0.112,0.916,6,-13.77,0,0.067,0.24,0.274,0.046,0.279,85.08,3,pop
+177,TESTTRACK000177,Río Claro,Horizonte,Canción de prueba 178,92,210869,False,0.388,0.389,4,-16.56,1,0.107,0.757,0.991,0.744,0.504,129.14,3,rock
+178,TESTTRACK000178,Midnight Arcade,Días Eléctricos,Canción de prueba 179,94,195499,False,0.75,0.843,9,-3.67,0,0.35,0.806,0.308,0.745,0.094,189.25,5,dance
+179,TESTTRACK000179,Café Central,Caminos,Canción de prueba 180,44,304822,False,0.658,0.13,0,-5.68,1,0.279,0.857,0.098,0.235,0.414,65.52,6,hip-hop
+180,TESTTRACK000180,Luna Norte,Noche Abierta,Canción de prueba 181,66,227572,False,0.434,0.474,2,-3.93,0,0.404,0.426,0.328,0.412,0.418,93.46,4,indie
+181,TESTTRACK000181,Mar Azul,Pequeños Mundos,Canción de prueba 182,37,240643,False,0.399,0.598,0,-11.39,0,0.13,0.97,0.785,0.775,0.838,78.47,7,jazz
+182,TESTTRACK000182,The Paper Moons,Frecuencia,Canción de prueba 183,93,246350,True,0.795,0.614,1,-13.78,0,0.07,0.564,0.721,0.066,0.598,166.07,7,classical
+183,TESTTRACK000183,Neon Avenue,A Contraluz,Canción de prueba 184,1,136206,True,0.32,0.683,5,-16.1,0,0.405,0.186,0.323,0.478,0.718,117.55,7,reggaeton
+184,TESTTRACK000184,Sofia Rivera,Luces de Invierno,Canción de prueba 185,47,157510,True,0.95,0.501,0,-4.04,0,0.417,0.088,0.114,0.745,0.947,100.91,5,pop
+185,TESTTRACK000185,Northbound,Horizonte,Canción de prueba 186,32,205239,True,0.454,0.267,4,-3.63,1,0.323,0.067,0.039,0.53,0.339,145.21,4,rock
+186,TESTTRACK000186,Echo Garden,Días Eléctricos,Canción de prueba 187,45,142565,True,0.736,0.871,11,-15.82,1,0.178,0.537,0.297,0.067,0.369,93.09,4,dance
+187,TESTTRACK000187,Alex Sol,Caminos,Canción de prueba 188,67,212621,False,0.323,0.652,1,-11.79,0,0.25,0.772,0.379,0.478,0.966,127.86,4,hip-hop
+188,TESTTRACK000188,Velvet Signals,Noche Abierta,Canción de prueba 189,12,338352,True,0.15,0.478,9,-6.83,1,0.217,0.093,0.562,0.119,0.752,126.0,7,indie
+189,TESTTRACK000189,Río Claro,Pequeños Mundos,Canción de prueba 190,8,293624,True,0.635,0.639,10,-5.93,1,0.394,0.036,0.556,0.189,0.86,144.29,7,jazz
+190,TESTTRACK000190,Midnight Arcade,Frecuencia,Canción de prueba 191,49,220853,False,0.388,0.719,1,-14.73,1,0.402,0.764,0.2,0.248,0.972,152.06,3,classical
+191,TESTTRACK000191,Café Central,A Contraluz,Canción de prueba 192,59,266525,False,0.354,0.135,2,-6.34,1,0.022,0.729,0.949,0.61,0.472,123.19,3,reggaeton
+192,TESTTRACK000192,Luna Norte,Luces de Invierno,Canción de prueba 193,88,224673,False,0.543,0.479,3,-8.43,1,0.448,0.079,0.385,0.161,0.352,97.37,7,pop
+193,TESTTRACK000193,Mar Azul,Horizonte,Canción de prueba 194,27,161889,False,0.522,0.909,8,-17.48,1,0.193,0.08,0.263,0.789,0.209,85.76,3,rock
+194,TESTTRACK000194,The Paper Moons,Días Eléctricos,Canción de prueba 195,13,257674,False,0.593,0.432,5,-4.77,0,0.204,0.69,0.868,0.308,0.568,68.99,3,dance
+195,TESTTRACK000195,Neon Avenue,Caminos,Canción de prueba 196,32,160876,True,0.719,0.353,-1,-6.42,0,0.391,0.836,0.089,0.039,0.056,170.97,3,hip-hop
+196,TESTTRACK000196,Sofia Rivera,Noche Abierta,Canción de prueba 197,74,176329,False,0.462,0.8,6,-10.18,0,0.445,0.15,0.831,0.06,0.478,175.22,5,indie
+197,TESTTRACK000197,Northbound,Pequeños Mundos,Canción de prueba 198,11,279652,True,0.324,0.468,7,-12.13,0,0.219,0.327,0.305,0.216,0.365,79.49,5,jazz
+198,TESTTRACK000198,Echo Garden,Frecuencia,Canción de prueba 199,81,329305,False,0.214,0.711,6,-4.44,0,0.085,0.009,0.047,0.615,0.987,65.83,4,classical
+199,TESTTRACK000199,Alex Sol,A Contraluz,Canción de prueba 200,33,299537,False,0.603,0.765,-1,-12.25,1,0.276,0.991,0.258,0.168,0.124,132.18,3,reggaeton

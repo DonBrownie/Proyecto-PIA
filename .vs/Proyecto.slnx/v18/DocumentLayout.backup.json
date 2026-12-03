@@ -1,0 +1,956 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35CC7F63-5600-5B69-0032-36F40B3019C7}|Proyecto.Consola\\Proyecto.Consola.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.consola\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CC7F63-5600-5B69-0032-36F40B3019C7}|Proyecto.Consola\\Proyecto.Consola.csproj|solutionrelative:proyecto.consola\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\data\\persistencestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\data\\persistencestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\services\\mcpcancionestools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\services\\mcpcancionestools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\configuracionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\configuracionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\data\\persistenceoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\data\\persistenceoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\data\\databaseconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\data\\databaseconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\services\\mcpchatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\services\\mcpchatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\controllers\\cancionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\controllers\\cancionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\services\\cancioncsvimporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\services\\cancioncsvimporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\services\\authsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\services\\authsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\services\\cancionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\services\\cancionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\mapper\\cancionmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\mapper\\cancionmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\controllers\\persistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\controllers\\persistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\configuracionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\configuracionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\registrowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\registrowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\registrowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\registrowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\principalwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\principalwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\masterwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\masterwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\masterwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\masterwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\principalwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\principalwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\detailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\detailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\models\\cancion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\models\\cancion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\view\\detailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\view\\detailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\services\\cancionapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\services\\cancionapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\services\\authapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\services\\authapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\repositories\\mysqlcancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\repositories\\mysqlcancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\repositories\\datasetusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\repositories\\datasetusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\repositories\\datasetcancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\repositories\\datasetcancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\repositories\\interfaces\\icancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\repositories\\interfaces\\icancionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\repositories\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\repositories\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rodri\\AppData\\Roaming\\Microsoft\\UserSecrets\\4b54b326-4b7e-4a1a-b2a7-ff662d8e233d\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\proyecto.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\proyecto.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\viewmodel\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\model\\loginresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\model\\loginresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\model\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\model\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\viewmodel\\masterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\masterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\viewmodel\\principalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\principalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\viewmodel\\detailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\detailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\viewmodel\\registroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\viewmodel\\registroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\dtos\\registrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\dtos\\registrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\dtos\\canciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\dtos\\canciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\model\\registroresponemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\model\\registroresponemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CBA436-EC86-4C2C-AD94-CBB7876A8A0C}|Proyecto.API\\Proyecto.API.csproj|solutionrelative:proyecto.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.wpf\\model\\registromodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C256BC-30A5-4D5C-9ED3-8750DC929051}|Proyecto.WPF\\Proyecto.WPF.csproj|solutionrelative:proyecto.wpf\\model\\registromodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|c:\\users\\rodri\\desktop\\proyecto-pia-feature-revision-final-shareable (1)\\proyecto-pia-feature-revision-final-shareable\\proyecto.datos\\proyecto.datos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{07341891-004A-4A4C-AF4D-074A62520D83}|Proyecto.Datos\\Proyecto.Datos.csproj|solutionrelative:proyecto.datos\\proyecto.datos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Consola\\Program.cs",
+              "RelativeDocumentMoniker": "Proyecto.Consola\\Program.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Consola\\Program.cs",
+              "RelativeToolTip": "Proyecto.Consola\\Program.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwEMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:18:34.717Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersistenceState.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Data\\PersistenceState.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Data\\PersistenceState.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Data\\PersistenceState.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Data\\PersistenceState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:08:52.871Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersistenceOptions.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Data\\PersistenceOptions.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Data\\PersistenceOptions.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Data\\PersistenceOptions.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Data\\PersistenceOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:08:52.099Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseConfig.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Data\\DatabaseConfig.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Data\\DatabaseConfig.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Data\\DatabaseConfig.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Data\\DatabaseConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:08:46.035Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:08:43.577Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "McpChatService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Services\\McpChatService.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Services\\McpChatService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Services\\McpChatService.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Services\\McpChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:07:36.299Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthSession.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Services\\AuthSession.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Services\\AuthSession.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Services\\AuthSession.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Services\\AuthSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:10:39.158Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PersistenciaController.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Controllers\\PersistenciaController.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Controllers\\PersistenciaController.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Controllers\\PersistenciaController.cs",
+              "RelativeToolTip": "Proyecto.API\\Controllers\\PersistenciaController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwCgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:06:26.671Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Proyecto.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:52:00.968Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "Proyecto.API\\Services\\AuthService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwEAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:51:56.438Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Proyecto.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\appsettings.json",
+              "RelativeToolTip": "Proyecto.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T20:56:14.693Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\TokenService.cs",
+              "RelativeToolTip": "Proyecto.API\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:06:14.216Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "McpCancionesTools.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\McpCancionesTools.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Services\\McpCancionesTools.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\McpCancionesTools.cs",
+              "RelativeToolTip": "Proyecto.API\\Services\\McpCancionesTools.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAIwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T08:59:59.247Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CancionesController.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Controllers\\CancionesController.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Controllers\\CancionesController.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Controllers\\CancionesController.cs",
+              "RelativeToolTip": "Proyecto.API\\Controllers\\CancionesController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowBoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:52:01.504Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConfiguracionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\ConfiguracionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\ConfiguracionWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\ConfiguracionWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\ConfiguracionWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:06:11.058Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:21:32.575Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CancionMapper.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Mapper\\CancionMapper.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Mapper\\CancionMapper.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Mapper\\CancionMapper.cs",
+              "RelativeToolTip": "Proyecto.API\\Mapper\\CancionMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T09:27:55.168Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CancionService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\CancionService.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Services\\CancionService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\CancionService.cs",
+              "RelativeToolTip": "Proyecto.API\\Services\\CancionService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:51:49.103Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CancionCsvImporter.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\CancionCsvImporter.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Services\\CancionCsvImporter.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Services\\CancionCsvImporter.cs",
+              "RelativeToolTip": "Proyecto.API\\Services\\CancionCsvImporter.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwD4AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T21:04:01.864Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ConfiguracionWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\ConfiguracionWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\ConfiguracionWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\ConfiguracionWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\ConfiguracionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T10:04:48.155Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegistroWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\RegistroWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\RegistroWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\RegistroWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\RegistroWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T13:13:18.522Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RegistroWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\RegistroWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\RegistroWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\RegistroWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\RegistroWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:15:40.265Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PrincipalWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\PrincipalWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\PrincipalWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\PrincipalWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\PrincipalWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T14:36:26.706Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MasterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\MasterWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\MasterWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\MasterWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\MasterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T14:36:36.873Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\LoginWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-24T14:21:55.427Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MasterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\MasterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\MasterWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\MasterWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\MasterWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wGUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:57:20.693Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PrincipalWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\PrincipalWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\PrincipalWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\PrincipalWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\PrincipalWindow.xaml.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAIwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:39:56.216Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DetailWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\DetailWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\DetailWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\DetailWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto.WPF\\View\\DetailWindow.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwF4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:07:03.189Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Cancion.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Models\\Cancion.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Models\\Cancion.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Models\\Cancion.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Models\\Cancion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:06:19.664Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DetailWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\DetailWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\View\\DetailWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\View\\DetailWindow.xaml",
+              "RelativeToolTip": "Proyecto.WPF\\View\\DetailWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T14:36:47.122Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CancionApiService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Services\\CancionApiService.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Services\\CancionApiService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Services\\CancionApiService.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Services\\CancionApiService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAywHEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:52:54.106Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AuthApiService.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Services\\AuthApiService.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Services\\AuthApiService.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Services\\AuthApiService.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Services\\AuthApiService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:05:57.187Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MySqlCancionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\MySqlCancionRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Repositories\\MySqlCancionRepository.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\MySqlCancionRepository.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Repositories\\MySqlCancionRepository.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAQwE4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:58:41.699Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ICancionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\Interfaces\\ICancionRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Repositories\\Interfaces\\ICancionRepository.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\Interfaces\\ICancionRepository.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Repositories\\Interfaces\\ICancionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:57:07.339Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DataSetCancionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\DataSetCancionRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Repositories\\DataSetCancionRepository.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\DataSetCancionRepository.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Repositories\\DataSetCancionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:00:40.769Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DataSetUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\DataSetUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Repositories\\DataSetUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\DataSetUsuarioRepository.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Repositories\\DataSetUsuarioRepository.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:25:58.713Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFcVAAAAAAAAAAAgwGYVAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-02T09:38:03.589Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "MasterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\MasterViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\MasterViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\MasterViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\MasterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:37:15.65Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Repositories\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Repositories\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "Proyecto.Datos\\Repositories\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:01:21.49Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\rodri\\AppData\\Roaming\\Microsoft\\UserSecrets\\4b54b326-4b7e-4a1a-b2a7-ff662d8e233d\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\4b54b326-4b7e-4a1a-b2a7-ff662d8e233d\\secrets.json",
+              "ToolTip": "C:\\Users\\rodri\\AppData\\Roaming\\Microsoft\\UserSecrets\\4b54b326-4b7e-4a1a-b2a7-ff662d8e233d\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\4b54b326-4b7e-4a1a-b2a7-ff662d8e233d\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T20:41:45.277Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Proyecto.API",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Proyecto.API.csproj",
+              "RelativeDocumentMoniker": "Proyecto.API\\Proyecto.API.csproj",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Proyecto.API.csproj",
+              "RelativeToolTip": "Proyecto.API\\Proyecto.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T15:12:18.158Z",
+              "OwnerCaption": "Proyecto.API"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwDIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:20:10.405Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Model\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Model\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Model\\LoginModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Model\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:04:21.581Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\RelayCommand.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\RelayCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:23:02.195Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LoginResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Model\\LoginResponseModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Model\\LoginResponseModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Model\\LoginResponseModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Model\\LoginResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:05:26.887Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PrincipalViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\PrincipalViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\PrincipalViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\PrincipalViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\PrincipalViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:37:06.626Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RegistroViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\RegistroViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\RegistroViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\RegistroViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\RegistroViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:29:17.288Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\DetailViewModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\ViewModel\\DetailViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\ViewModel\\DetailViewModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\ViewModel\\DetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T14:37:24.692Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Proyecto.API\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:55:21.032Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CancionDto.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\DTOs\\CancionDto.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\DTOs\\CancionDto.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\DTOs\\CancionDto.cs",
+              "RelativeToolTip": "Proyecto.API\\DTOs\\CancionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T08:27:41.23Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "RegistroDto.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\DTOs\\RegistroDto.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\DTOs\\RegistroDto.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\DTOs\\RegistroDto.cs",
+              "RelativeToolTip": "Proyecto.API\\DTOs\\RegistroDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:55:15.417Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RegistroResponeModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Model\\RegistroResponeModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Model\\RegistroResponeModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Model\\RegistroResponeModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Model\\RegistroResponeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T13:33:10.874Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RegistroModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Model\\RegistroModel.cs",
+              "RelativeDocumentMoniker": "Proyecto.WPF\\Model\\RegistroModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.WPF\\Model\\RegistroModel.cs",
+              "RelativeToolTip": "Proyecto.WPF\\Model\\RegistroModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T13:03:43.131Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Proyecto.Datos",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Proyecto.Datos.csproj",
+              "RelativeDocumentMoniker": "Proyecto.Datos\\Proyecto.Datos.csproj",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.Datos\\Proyecto.Datos.csproj",
+              "RelativeToolTip": "Proyecto.Datos\\Proyecto.Datos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-24T09:58:53.643Z",
+              "OwnerCaption": "Proyecto.Datos"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Program.cs",
+              "RelativeDocumentMoniker": "Proyecto.API\\Program.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\Proyecto-PIA-feature-revision-final-shareable (1)\\Proyecto-PIA-feature-revision-final-shareable\\Proyecto.API\\Program.cs",
+              "RelativeToolTip": "Proyecto.API\\Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwFkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T08:19:56.763Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

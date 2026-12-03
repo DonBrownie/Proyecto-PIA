@@ -1,0 +1,32 @@
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.deps.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.runtimeconfig.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.runtimeconfig.dev.json
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.pdb
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.csproj.AssemblyReference.cache
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.AssemblyInfoInputs.cache
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.AssemblyInfo.cs
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.csproj.CoreCompileInputs.cache
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\refint\Proyecto.Datos.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.pdb
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.genruntimeconfig.cache
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\ref\Proyecto.Datos.dll
+C:\Users\rodri\Downloads\Proyecto_Spotify_Organizado\Proyecto_Spotify_Organizado\Proyecto.Datos\obj\Debug\net10.0\Proyecto.B335D156.Up2Date
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.deps.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.runtimeconfig.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.runtimeconfig.dev.json
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\bin\Debug\net10.0\Proyecto.Datos.pdb
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.csproj.AssemblyReference.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.AssemblyInfoInputs.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.AssemblyInfo.cs
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.csproj.CoreCompileInputs.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\refint\Proyecto.Datos.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.pdb
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.Datos.genruntimeconfig.cache
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\ref\Proyecto.Datos.dll
+C:\Users\rodri\Desktop\Proyecto-PIA-feature-revision-final-shareable (1)\Proyecto-PIA-feature-revision-final-shareable\Proyecto.Datos\obj\Debug\net10.0\Proyecto.B335D156.Up2Date
