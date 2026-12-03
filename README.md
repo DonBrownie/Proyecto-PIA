@@ -8,7 +8,7 @@ Solución .NET con API REST protegida por JWT y clientes WPF, MAUI y consola. To
 2. Ejecuta la API: `dotnet run --project Proyecto.API --launch-profile https`.
 3. Inicia `Proyecto.WPF` desde Visual Studio o con `dotnet run --project Proyecto.WPF`. Registra un usuario en la pantalla de acceso.
 4. Para la aplicación de consola, ejecuta `dotnet run --project Proyecto.Consola`. El valor predeterminado es `https://localhost:7257/`; puedes cambiarlo con `PROYECTO_API_URL`. Confía el certificado de desarrollo de HTTPS si el sistema lo solicita.
-5. 
+
 El modo inicial configurado en `Proyecto.API/appsettings.json` es `DataSet`, por lo que las operaciones de canciones y el registro/inicio de sesión funcionan en memoria sin MySQL. Esos datos se pierden al detener la API. La configuración de MySQL no incluye contraseña; antes de activar ese modo, configura `ConnectionStrings:MySql` localmente mediante `dotnet user-secrets set "ConnectionStrings:MySql" "<cadena-de-conexion>" --project Proyecto.API` o la variable `ConnectionStrings__MySql`.
 
 ## Persistencia y carga del dataset
